@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bay 4 Assignments — Valley View</title>
+<style>
+  :root { color-scheme: dark; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #071126 0%, #12183a 55%, #090f24 100%);
+    color: #f4f7ff;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 24px;
+    background: linear-gradient(180deg, rgba(26,34,73,.94), rgba(13,21,48,.94));
+    border: 1px solid rgba(124,92,255,.28);
+    border-radius: 16px;
+    margin-bottom: 20px;
+  }
+  .header-left { display: flex; align-items: center; gap: 16px; }
+  .header-left img { height: 32px; filter: brightness(0) invert(1); }
+  .header-title { font-size: 22px; font-weight: 700; }
+  .header-right { display: flex; align-items: center; gap: 16px; color: #94a3b8; font-size: 13px; }
+  .refresh-badge { 
+    background: rgba(139,92,246,.18); border: 1px solid rgba(139,92,246,.35);
+    border-radius: 8px; padding: 6px 14px; font-size: 12px; color: #c4b5fd;
+  }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .kpi-card {
+    background: linear-gradient(180deg, rgba(26,34,73,.94), rgba(13,21,48,.94));
+    border: 1px solid rgba(124,92,255,.28);
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 12px 30px rgba(0,0,0,.22);
+  }
+  .kpi-card span { display: block; font-size: 12px; color: #94a3b8; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; margin-bottom: 6px; }
+  .kpi-card strong { display: block; font-size: 32px; font-weight: 800; line-height: 1.1; }
+  .kpi-card small { display: block; font-size: 11px; color: #64748b; margin-top: 4px; }
+  .kpi-card .accent { color: #fbbf24; }
+  .kpi-card .muted { color: #a78bfa; }
+  
+  .panel {
+    background: linear-gradient(180deg, rgba(26,34,73,.94), rgba(13,21,48,.94));
+    border: 1px solid rgba(124,92,255,.28);
+    border-radius: 16px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.22);
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  .panel-header {
+    padding: 18px 24px;
+    border-bottom: 1px solid rgba(39,52,95,.55);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .panel-header h2 { font-size: 16px; font-weight: 700; }
+  .panel-header .badge {
+    background: rgba(139,92,246,.22); border: 1px solid rgba(139,92,246,.3);
+    border-radius: 999px; padding: 4px 12px; font-size: 12px; color: #c4b5fd; font-weight: 600;
+  }
+  .table-wrap { overflow-x: auto; max-height: 480px; overflow-y: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead { position: sticky; top: 0; z-index: 2; }
+  th {
+    background: rgba(12,20,44,.97); color: #aab6d3; font-weight: 700; text-align: left;
+    padding: 11px 14px; border-bottom: 1px solid rgba(39,52,95,.75); font-size: 11px; text-transform: uppercase; letter-spacing: .04em;
+  }
+  td { padding: 10px 14px; border-bottom: 1px solid rgba(39,52,95,.45); color: #f4f7ff; }
+  tr:hover td { background: rgba(139,92,246,.06); }
+  .status-pill {
+    display: inline-block; border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 700;
+    letter-spacing: .02em;
+  }
+  .status-active { background: rgba(34,197,94,.18); color: #4ade80; border: 1px solid rgba(34,197,94,.3); }
+  .status-closed { background: rgba(148,163,184,.12); color: #94a3b8; border: 1px solid rgba(148,163,184,.25); }
+  .status-progress { background: rgba(251,191,36,.18); color: #fbbf24; border: 1px solid rgba(251,191,36,.3); }
+  
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+  
+  .bar-wrap { height: 10px; background: rgba(255,255,255,.06); border-radius: 5px; overflow: hidden; margin-top: 6px; }
+  .bar-fill { height: 100%; border-radius: 5px; transition: width .3s; }
+  .bar-outbound { background: linear-gradient(90deg, #7c3aed, #a78bfa); }
+  .bar-inbound { background: linear-gradient(90deg, #06b6d4, #22d3ee); }
+  
+  .door-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 10px;
+    padding: 18px 24px;
+  }
+  .door-card {
+    background: rgba(12,20,44,.6); border: 1px solid rgba(39,52,95,.55); border-radius: 12px;
+    padding: 14px 16px; display: flex; flex-direction: column; gap: 6px;
+  }
+  .door-card.active { border-color: rgba(34,197,94,.45); background: rgba(34,197,94,.06); }
+  .door-card .door-label { font-size: 13px; font-weight: 700; }
+  .door-card .door-status { font-size: 11px; }
+  .door-card .door-assignee { font-size: 11px; color: #a78bfa; }
+  
+  .meta-row {
+    padding: 12px 24px; border-top: 1px solid rgba(39,52,95,.55);
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12px; color: #64748b;
+  }
+  .data-source { color: #fbbf24; font-weight: 600; }
+  
+  .empty-state {
+    padding: 40px 24px; text-align: center; color: #64748b; font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-left">
+    <img src="https://unisco.sfo3.digitaloceanspaces.com/design-unisco-com/svg/unis-logo.svg" alt="UNIS">
+    <span class="header-title">Bay 4 Assignments — Valley View — DOCK50–DOCK72</span>
+  </div>
+  <div class="header-right">
+    <span>GURUNANDA, LLC</span>
+    <span class="refresh-badge">WISE · Refreshed <span id="refreshedAt">2026-07-30T17:00 PDT</span></span>
+  </div>
+</div>
+
+<!-- KPI ROW -->
+<div class="kpi-grid">
+  <div class="kpi-card">
+    <span>Total Doors Occupied</span>
+    <strong class="accent">23<span style="font-size:18px;font-weight:500">/23</span></strong>
+    <small>Bay 4 (DOCK50–DOCK72) — 100% occupied</small>
+  </div>
+  <div class="kpi-card">
+    <span>Active Doors</span>
+    <strong class="accent">5</strong>
+    <small>Currently in-progress activity</small>
+  </div>
+  <div class="kpi-card">
+    <span>Load Tasks (All-Time)</span>
+    <strong>2,482</strong>
+    <small>Total across Bay 4 doors</small>
+  </div>
+  <div class="kpi-card">
+    <span>Receive Tasks (All-Time)</span>
+    <strong class="muted">2,470</strong>
+    <small>Total across Bay 4 doors</small>
+  </div>
+  <div class="kpi-card">
+    <span>Inbound vs Outbound Mix</span>
+    <strong style="font-size:22px;">
+      <span style="color:#a78bfa">50.1%</span> / <span style="color:#06b6d4">49.9%</span>
+    </strong>
+    <small>Load (2,482) vs Receive (2,470)</small>
+    <div class="bar-wrap">
+      <div style="display:flex;height:100%;">
+        <div class="bar-fill bar-outbound" style="width:50.1%"></div>
+        <div class="bar-fill bar-inbound" style="width:49.9%"></div>
+      </div>
+    </div>
+  </div>
+  <div class="kpi-card">
+    <span>Outbound Orders</span>
+    <strong>200</strong>
+    <small>194 PLANNED · 6 OPEN — 0 loaded</small>
+  </div>
+  <div class="kpi-card">
+    <span>% Scheduled Outbounds Loaded</span>
+    <strong>0%</strong>
+    <small>200 orders — none yet loaded today</small>
+  </div>
+  <div class="kpi-card">
+    <span>% Scheduled Inbounds Received</span>
+    <strong class="muted">—</strong>
+    <small>Appointment API unavailable</small>
+  </div>
+</div>
+
+<!-- TWO COLUMN LAYOUT -->
+<div class="two-col">
+
+<!-- LEFT: ASSIGNED ACTIVITY + ACTIVE DOORS -->
+<div>
+
+<!-- ASSIGNED ACTIVITY: Arnulfo LIVE_LOAD -->
+<div class="panel">
+  <div class="panel-header">
+    <h2>Assigned Activity — Guru Live Load · Arnulfo Munguia</h2>
+    <span class="badge">264 tasks · 1 active</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Task ID</th>
+          <th>Status</th>
+          <th>Door</th>
+          <th>DN / Load</th>
+          <th>Check-In</th>
+          <th>Duration</th>
+        </tr>
+      </thead>
+      <tbody id="arnulfo-live-table">
+      </tbody>
+    </table>
+  </div>
+  <div class="meta-row">
+    <span>Arnulfo Munguia · <span class="data-source">WISE Live Load Tasks</span></span>
+    <span>1 IN_PROGRESS · 261 CLOSED · 2 CANCELLED</span>
+  </div>
+</div>
+
+<!-- DOOR UTILIZATION -->
+<div class="panel">
+  <div class="panel-header">
+    <h2>Door Utilization — DOCK50–DOCK72</h2>
+    <span class="badge">5 active · 23 occupied</span>
+  </div>
+  <div class="door-grid" id="door-grid">
+  </div>
+  <div class="meta-row">
+    <span>Active = currently assigned tasks · <span class="data-source">WISE</span></span>
+    <span>23 of 23 doors occupied</span>
+  </div>
+</div>
+
+</div><!-- /left -->
+
+<!-- RIGHT: ASSIGNEE BREAKDOWN + OUTBOUND ORDERS -->
+<div>
+
+<!-- ASSIGNMENTS BY ASSIGNEE -->
+<div class="panel">
+  <div class="panel-header">
+    <h2>Assignments by Assignee — Bay 4</h2>
+    <span class="badge" id="assignee-total">0 assignees</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Assignee</th>
+          <th>Total Tasks</th>
+          <th>Load</th>
+          <th>Receive</th>
+        </tr>
+      </thead>
+      <tbody id="assignee-table">
+      </tbody>
+    </table>
+  </div>
+  <div class="meta-row">
+    <span>All-time task counts · <span class="data-source">WISE Bay 4</span></span>
+    <span id="assignee-summary-total"></span>
+  </div>
+</div>
+
+<!-- OUTBOUND ORDERS -->
+<div class="panel">
+  <div class="panel-header">
+    <h2>Outbound Orders — GURUNANDA</h2>
+    <span class="badge">200 total</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Status</th>
+          <th>Count</th>
+          <th>% of Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="status-pill status-progress">PLANNED</span></td>
+          <td><strong>194</strong></td>
+          <td>97.0%</td>
+        </tr>
+        <tr>
+          <td><span class="status-pill status-active">OPEN</span></td>
+          <td><strong>6</strong></td>
+          <td>3.0%</td>
+        </tr>
+        <tr style="background:rgba(251,191,36,.04);">
+          <td colspan="3" style="text-align:center;color:#64748b;padding:14px;">
+            No orders are currently LOADED. Scheduled outbound % unavailable — appointment API returned no data.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="meta-row">
+    <span>GURUNANDA, LLC (ORG-655875) · <span class="data-source">WISE</span></span>
+    <span>200 outbound orders</span>
+  </div>
+</div>
+
+</div><!-- /right -->
+
+</div><!-- /two-col -->
+
+<script>
+// ── EMBEDDED DATA ──
+var DATA = {
+  refreshedAt: "2026-07-30T17:00 PDT",
+  
+  // Arnulfo LIVE_LOAD tasks (sorted: IN_PROGRESS first)
+  arnulfoTasks: [
+    {"id":"TASK-5331479","status":"IN_PROGRESS","dockId":"552","door":"DOCK53","loads":["DN-3269666"],"checkIn":"2026-07-30T23:13:50","startTime":"2026-07-30T22:54:24"},
+    {"id":"TASK-5330957","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-5072625","QCSAMPLE7/30"],"checkIn":"2026-07-30T20:34:51","startTime":"2026-07-30T20:34:02","endTime":"2026-07-30T20:49:39"},
+    {"id":"TASK-5319720","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3254484"],"checkIn":"2026-07-21T21:24:37","startTime":"2026-07-21T21:20:32","endTime":"2026-07-22T18:42:14"},
+    {"id":"TASK-5317548","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["Shipment008 UNIS BOL"],"checkIn":"2026-07-18T20:53:07","startTime":"2026-07-18T20:50:30","endTime":"2026-07-18T23:45:12"},
+    {"id":"TASK-5311171","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3243177"],"checkIn":"2026-07-10T23:07:45","startTime":"2026-07-10T22:58:43","endTime":"2026-07-11T02:01:31"},
+    {"id":"TASK-5309530","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["NITINS0706"],"checkIn":"2026-07-08T22:42:45","startTime":"2026-07-08T22:36:18","endTime":"2026-07-09T01:41:00"},
+    {"id":"TASK-5304632","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["CS02419963 UNIS BOL"],"checkIn":"2026-07-01T20:10:00","startTime":"2026-07-01T19:58:10","endTime":"2026-07-01T21:24:35"},
+    {"id":"TASK-5281114","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3189543"],"checkIn":"2026-06-06T17:27:17","startTime":"2026-06-06T17:18:44","endTime":"2026-06-06T19:25:01"},
+    {"id":"TASK-5274721","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3180277"],"checkIn":"2026-05-28T19:31:55","startTime":"2026-05-28T19:12:16","endTime":"2026-05-28T20:05:41"},
+    {"id":"TASK-5260898","status":"CANCELLED","dockId":"570","door":"DOCK50","loads":[],"checkIn":"","startTime":"","endTime":""},
+    {"id":"TASK-5214402","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3091362"],"checkIn":"2026-04-02T21:21:01","startTime":"2026-04-02T21:12:56","endTime":"2026-04-02T21:58:33"}
+  ],
+  
+  // Door data
+  doors: [
+    {"door":"DOCK50","active":true,"loadTasks":0,"receiveTasks":1,"total":119,"assignees":["daira gonzalez"]},
+    {"door":"DOCK51","active":false,"loadTasks":0,"receiveTasks":0,"total":173,"assignees":[]},
+    {"door":"DOCK52","active":true,"loadTasks":1,"receiveTasks":0,"total":250,"assignees":["ARNULFO MUNGUIA"]},
+    {"door":"DOCK53","active":true,"loadTasks":2,"receiveTasks":0,"total":249,"assignees":["ARNULFO MUNGUIA"]},
+    {"door":"DOCK54","active":true,"loadTasks":1,"receiveTasks":0,"total":349,"assignees":["ARNULFO MUNGUIA"]},
+    {"door":"DOCK55","active":false,"loadTasks":0,"receiveTasks":0,"total":342,"assignees":[]},
+    {"door":"DOCK56","active":false,"loadTasks":0,"receiveTasks":0,"total":318,"assignees":[]},
+    {"door":"DOCK57","active":false,"loadTasks":0,"receiveTasks":0,"total":240,"assignees":[]},
+    {"door":"DOCK58","active":false,"loadTasks":0,"receiveTasks":0,"total":184,"assignees":[]},
+    {"door":"DOCK59","active":false,"loadTasks":0,"receiveTasks":0,"total":115,"assignees":[]},
+    {"door":"DOCK60","active":false,"loadTasks":0,"receiveTasks":0,"total":114,"assignees":[]},
+    {"door":"DOCK61","active":false,"loadTasks":0,"receiveTasks":0,"total":73,"assignees":[]},
+    {"door":"DOCK62","active":false,"loadTasks":0,"receiveTasks":0,"total":118,"assignees":[]},
+    {"door":"DOCK63","active":false,"loadTasks":0,"receiveTasks":0,"total":41,"assignees":[]},
+    {"door":"DOCK64","active":false,"loadTasks":0,"receiveTasks":0,"total":60,"assignees":[]},
+    {"door":"DOCK65","active":false,"loadTasks":0,"receiveTasks":0,"total":83,"assignees":[]},
+    {"door":"DOCK66","active":false,"loadTasks":0,"receiveTasks":0,"total":255,"assignees":[]},
+    {"door":"DOCK67","active":true,"loadTasks":0,"receiveTasks":1,"total":205,"assignees":["DANIELA GONZALEZ"]},
+    {"door":"DOCK68","active":false,"loadTasks":0,"receiveTasks":0,"total":103,"assignees":[]},
+    {"door":"DOCK69","active":false,"loadTasks":0,"receiveTasks":0,"total":155,"assignees":[]},
+    {"door":"DOCK70","active":false,"loadTasks":0,"receiveTasks":0,"total":93,"assignees":[]},
+    {"door":"DOCK71","active":false,"loadTasks":0,"receiveTasks":0,"total":90,"assignees":[]},
+    {"door":"DOCK72","active":false,"loadTasks":0,"receiveTasks":0,"total":10,"assignees":[]}
+  ],
+  
+  // Assignee breakdown
+  assignees: [
+    {"name":"ARNULFO MUNGUIA","total":822,"load":820,"receive":2},
+    {"name":"DANIEL BELTRAN","total":801,"load":800,"receive":1},
+    {"name":"MARIANA RODRIGUEZ DESIDERIO","total":463,"load":0,"receive":463},
+    {"name":"CAREN CUBIDES","total":404,"load":0,"receive":404},
+    {"name":"Caren Cubides","total":401,"load":1,"receive":400},
+    {"name":"DANIELA GONZALEZ","total":354,"load":0,"receive":354},
+    {"name":"daira gonzalez","total":323,"load":0,"receive":323},
+    {"name":"GEORGE LC BROWN","total":152,"load":152,"receive":0},
+    {"name":"RENATO ROSALES GARCIA","total":150,"load":150,"receive":0},
+    {"name":"MARTIN MUNGUIA","total":100,"load":100,"receive":0},
+    {"name":"Fatima Del Rosario Ponce","total":98,"load":0,"receive":98},
+    {"name":"RUFINO MUNGUIA","total":84,"load":1,"receive":83},
+    {"name":"David Ramirez Selva","total":77,"load":77,"receive":0},
+    {"name":"JULIO CESAR ALVARADO","total":70,"load":64,"receive":6},
+    {"name":"ANABEL GONZALEZ","total":64,"load":1,"receive":63},
+    {"name":"NAHOMI CABALLERO","total":53,"load":0,"receive":53},
+    {"name":"LUIS VELAZQUEZ","total":39,"load":34,"receive":5},
+    {"name":"luis chiguil","total":39,"load":0,"receive":39},
+    {"name":"JESUS ESPINOZA","total":37,"load":27,"receive":10},
+    {"name":"LORENZO RODRIGUEZ","total":32,"load":32,"receive":0},
+    {"name":"Viridiana Martinez","total":24,"load":0,"receive":24},
+    {"name":"PEDRO AVILA","total":23,"load":21,"receive":2},
+    {"name":"RAMON SICAIROS MORALES","total":22,"load":22,"receive":0},
+    {"name":"Anthony Vazquez","total":22,"load":20,"receive":2},
+    {"name":"Felix Nieto wences","total":21,"load":0,"receive":21}
+  ]
+};
+
+// ── RENDER ──
+
+function fmtTime(iso) {
+  if (!iso) return '—';
+  var d = new Date(iso);
+  if (isNaN(d.getTime())) return iso;
+  return d.toLocaleString('en-US', {timeZone:'America/Los_Angeles', month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
+}
+
+function fmtDuration(start, end) {
+  if (!start || !end) return '—';
+  var s = new Date(start), e = new Date(end);
+  if (isNaN(s.getTime()) || isNaN(e.getTime())) return '—';
+  var ms = e - s;
+  if (ms < 0) return '—';
+  var h = Math.floor(ms/3600000);
+  var m = Math.floor((ms%3600000)/60000);
+  return h ? h+'h '+m+'m' : m+'m';
+}
+
+function statusClass(s) {
+  if (s === 'IN_PROGRESS') return 'status-progress';
+  if (s === 'CLOSED') return 'status-closed';
+  return 'status-active';
+}
+
+// Render Arnulfo tasks
+var tbody = document.getElementById('arnulfo-live-table');
+DATA.arnulfoTasks.forEach(function(t) {
+  var tr = document.createElement('tr');
+  tr.innerHTML = [
+    '<td><strong>'+t.id+'</strong></td>',
+    '<td><span class="status-pill '+statusClass(t.status)+'">'+t.status.replace('_',' ')+'</span></td>',
+    '<td>'+t.door+'</td>',
+    '<td>'+t.loads.join(', ')+'</td>',
+    '<td>'+fmtTime(t.checkIn)+'</td>',
+    '<td>'+fmtDuration(t.startTime, t.endTime || (t.status==='IN_PROGRESS' ? new Date().toISOString() : t.endTime))+'</td>'
+  ].join('');
+  tbody.appendChild(tr);
+});
+
+// Render doors
+var doorGrid = document.getElementById('door-grid');
+DATA.doors.forEach(function(d) {
+  var el = document.createElement('div');
+  el.className = 'door-card' + (d.active ? ' active' : '');
+  el.innerHTML = [
+    '<span class="door-label">'+d.door+'</span>',
+    '<span class="door-status">'+ (d.active ? '🟢 Active' : '⚫ Idle') +' · '+d.total+' tasks</span>',
+    d.assignees.length ? '<span class="door-assignee">👤 '+d.assignees.join(', ')+'</span>' : '<span class="door-assignee" style="color:#64748b;">—</span>'
+  ].join('');
+  doorGrid.appendChild(el);
+});
+
+// Render assignees
+var aBody = document.getElementById('assignee-table');
+DATA.assignees.forEach(function(a) {
+  var tr = document.createElement('tr');
+  tr.innerHTML = [
+    '<td><strong>'+a.name+'</strong></td>',
+    '<td><strong>'+a.total+'</strong></td>',
+    '<td>'+(a.load || '0')+'</td>',
+    '<td>'+(a.receive || '0')+'</td>'
+  ].join('');
+  aBody.appendChild(tr);
+});
+document.getElementById('assignee-total').textContent = DATA.assignees.length + ' assignees';
+document.getElementById('assignee-summary-total').textContent = 'Top 25 of ' + DATA.assignees.length + ' assignees shown';
+
+// Refresh time
+document.getElementById('refreshedAt').textContent = DATA.refreshedAt;
+</script>
+</body>
+</html>
