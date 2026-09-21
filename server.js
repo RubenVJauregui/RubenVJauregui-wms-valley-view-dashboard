@@ -651,11 +651,49 @@ function normalizeWiseCode(value) {
   return String(value || '').toUpperCase().replace(/[^A-Z0-9]+/g, '_').replace(/^_+|_+$/g, '');
 }
 
+function equipmentFieldText(value) {
+  if (Array.isArray(value)) return value.filter(Boolean).map((item) => String(item).trim()).filter(Boolean).join(', ');
+  return String(value || '').trim();
+}
+
+function equipmentCustomerName(row) {
+  return equipmentFieldText(row.customerNames) ||
+    equipmentFieldText(row.customerName) ||
+    equipmentFieldText(row.customer?.name);
+}
+
+function equipmentCustomerId(row) {
+  return equipmentFieldText(row.customerIds) ||
+    equipmentFieldText(row.customerId) ||
+    equipmentFieldText(row.customerOrgId) ||
+    equipmentFieldText(row.customer?.id);
+}
+
+function isFullToOffloadStatus(row) {
+  const status = normalizeWiseCode(row.equipmentStatus || row.status || '');
+  const detail = normalizeWiseCode(row.equipmentOperationStatus || row.details || row.operationStatus || '');
+  return status === 'FULL_TO_OFFLOAD' || detail === 'FULL_TO_OFFLOAD' || (status === 'FULL' && detail === 'FULL_TO_OFFLOAD');
+}
+
 function isFullToOffloadContainer(row) {
   const type = normalizeWiseCode(row.equipmentType || row.type || '');
   const status = normalizeWiseCode(row.equipmentStatus || row.status || '');
   const detail = normalizeWiseCode(row.equipmentOperationStatus || row.details || row.operationStatus || '');
   return type === 'CONTAINER' && status === 'FULL' && detail === 'FULL_TO_OFFLOAD';
+}
+
+function isUnassignedEquipment(row) {
+  const customerName = equipmentCustomerName(row);
+  const customerId = equipmentCustomerId(row);
+  const normalizedName = normalizeWiseCode(customerName);
+  return (!customerName && !customerId) || ['PENDING', 'UNASSIGNED', 'UNKNOWN'].includes(normalizedName);
+}
+
+function isNightShiftFullToOffloadEquipment(row) {
+  const type = normalizeWiseCode(row.equipmentType || row.type || '');
+  if (!isFullToOffloadStatus(row)) return false;
+  if (type === 'CONTAINER') return true;
+  return type.includes('TRAILER') && isUnassignedEquipment(row);
 }
 
 function isTrailerOrContainerEquipment(row) {
@@ -965,6 +1003,12 @@ function nightShiftCustomerName(customer, customerId = '') {
   }
   if (normalizeName(customer).includes('SIMPLE MODERN')) return 'SIMPLE MODERN';
   return String(customer || customerId || '').trim();
+}
+
+function nightShiftDisplayCustomer(customer, customerId = '') {
+  const resolved = nightShiftCustomerName(customer, customerId);
+  const normalized = normalizeWiseCode(resolved);
+  return !resolved || ['PENDING', 'UNASSIGNED', 'UNKNOWN'].includes(normalized) ? 'Pending' : resolved;
 }
 
 function getTaskAssignedAt(task) {
@@ -2503,11 +2547,8 @@ app.post(['/api/dashboard', '/api/dashboard/:variant'], requireAuth, async (req,
     if (Array.isArray(equipment)) {
         result.inYardFullEquipment.rows = equipment
           .filter(e => {
-            const customerId = e.customerId || e.customer?.id || e.customerOrgId || '';
-            const customerName = e.customerName || e.customer?.name || '';
-            const status = e.equipmentStatus || e.status || '';
-            const opStatus = e.equipmentOperationStatus || e.details || e.operationStatus || '';
-            const type = e.equipmentType || e.type || '';
+            const customerId = tab === 'nightShift' ? equipmentCustomerId(e) : (e.customerId || e.customer?.id || e.customerOrgId || '');
+            const customerName = tab === 'nightShift' ? equipmentCustomerName(e) : (e.customerName || e.customer?.name || '');
 
             // Section 1 should follow the Full-to-Offload Sheet2 pivot customer set.
             const pivotCustomerNames = [
@@ -2535,15 +2576,7 @@ app.post(['/api/dashboard', '/api/dashboard/:variant'], requireAuth, async (req,
 
             if (useFullToOffloadMetric) {
               if (tab === 'nightShift') {
-                // Night Shift shows only FULL containers not yet devanned.
-                // Not devanned means the WISE operation/detail status is FULL_TO_OFFLOAD.
-                // The only customer exclusion is Euromarket / Crate & Barrel.
-                const fullStatus = normalizeWiseCode(status) === 'FULL';
-                const containerType = normalizeWiseCode(type).includes('CONTAINER');
-                const notDevanned = normalizeWiseCode(opStatus) === 'FULL_TO_OFFLOAD';
-                return containerType
-                  && fullStatus
-                  && notDevanned
+                return isNightShiftFullToOffloadEquipment(e)
                   && !isEuromarketCustomer(customerName)
                   && !isEuromarketCustomer(customerId);
               }
@@ -2561,7 +2594,9 @@ app.post(['/api/dashboard', '/api/dashboard/:variant'], requireAuth, async (req,
             checkIn: e.gateCheckInTime || e.checkIn || e.checkInTime || e.createdTime || '',
             timeInYard: e.inYardTime || e.timeInYard || '',
             customer: useFullToOffloadMetric
-              ? nightShiftCustomerName(e.customerName || e.customer?.name || '', e.customerId || e.customer?.id || e.customerOrgId || '')
+              ? (tab === 'nightShift'
+                ? nightShiftDisplayCustomer(equipmentCustomerName(e), equipmentCustomerId(e))
+                : nightShiftCustomerName(e.customerName || e.customer?.name || '', e.customerId || e.customer?.id || e.customerOrgId || ''))
               : (e.customerName || e.customer?.name || e.customerId || ''),
             location: e.locationName || e.location || '',
             status: e.equipmentStatus || e.status || '',
@@ -2584,7 +2619,7 @@ app.post(['/api/dashboard', '/api/dashboard/:variant'], requireAuth, async (req,
           // This matches the customer chip buttons shown in the UI.
           const nightShiftRows = result.inYardFullEquipment.rows.filter(e => {
             const c = String(e.customer || '').trim();
-            return c && normalizeName(c) !== normalizeName('Night Shift — All FULL Trailers & Containers');
+            return normalizeName(c) !== normalizeName('Night Shift — All FULL Trailers & Containers');
           });
           const sortedNightShiftRows = [...nightShiftRows].sort((a, b) => {
             const at = new Date(a.checkIn || a.gateCheckInTime || a.createdTime || 0).getTime();
