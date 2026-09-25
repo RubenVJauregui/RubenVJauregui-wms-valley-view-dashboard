@@ -460,28 +460,30 @@ export function Dashboard({
 
   const inYardRows = data?.inYardFullEquipment?.rows ?? [];
   const yardSupported = data?.inYardFullEquipment?.supported ?? false;
+  const missingValueLabel = activeTab === "nightShift" ? "—" : "Pending";
+  const missingCustomerLabel = activeTab === "nightShift" ? "Unassigned" : "Pending";
   const equipmentCustomerSet: { name: string; count: number }[] = useMemo(() => {
     const counts = new Map<string, number>();
     for (const row of inYardRows) {
-      const name = row.customer || "Pending";
+      const name = row.customer || missingCustomerLabel;
       const key = normalizeCustomerNameForCount(name);
       const existing = counts.get(key) ?? 0;
       counts.set(key, existing + 1);
     }
     return Array.from(counts.entries())
       .map(([key, count]) => ({
-        name: inYardRows.find((row) => normalizeCustomerNameForCount(row.customer || "Pending") === key)?.customer || "Pending",
+        name: inYardRows.find((row) => normalizeCustomerNameForCount(row.customer || missingCustomerLabel) === key)?.customer || missingCustomerLabel,
         count,
       }))
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
-  }, [inYardRows]);
+  }, [inYardRows, missingCustomerLabel]);
   const filteredInYardRows = useMemo(() => {
     if (!selectedEquipmentCustomer) return inYardRows;
     const selectedKey = normalizeCustomerNameForCount(selectedEquipmentCustomer);
     return inYardRows.filter(
-      (row) => normalizeCustomerNameForCount(row.customer || "Pending") === selectedKey
+      (row) => normalizeCustomerNameForCount(row.customer || missingCustomerLabel) === selectedKey
     );
-  }, [inYardRows, selectedEquipmentCustomer]);
+  }, [inYardRows, selectedEquipmentCustomer, missingCustomerLabel]);
 
   useEffect(() => {
     if (!selectedEquipmentCustomer) return;
@@ -657,14 +659,14 @@ export function Dashboard({
               <strong>
                 {data?.plannedOrders.supported
                   ? fmtNum(plannedRows.length)
-                  : "Pending"}
+                  : missingValueLabel}
               </strong>
               <small>{data?.customer.name ?? facility.name}</small>
             </div>
             <div className="stat-card">
               <span>In-Yard Equipment</span>
               <strong>
-                {yardSupported ? fmtNum(inYardRows.length) : "Pending"}
+                {yardSupported ? fmtNum(inYardRows.length) : missingValueLabel}
               </strong>
               <small>FULL equipment not yet devanned</small>
             </div>
@@ -764,10 +766,10 @@ export function Dashboard({
                         key={`${r.equipmentNumber}-${r.entryTicket}`}
                       >
                         <td className="strong">{r.equipmentNumber}</td>
-                        <td>{r.entryTicket || "Pending"}</td>
-                        <td>{fmtDate(r.checkIn)}</td>
-                        <td>{r.timeInYard || "Pending"}</td>
-                        <td>{r.customer || "Pending"}</td>
+                        <td>{r.entryTicket || missingValueLabel}</td>
+                        <td>{r.checkIn ? fmtDate(r.checkIn) : missingValueLabel}</td>
+                        <td>{r.timeInYard || missingValueLabel}</td>
+                        <td>{r.customer || missingCustomerLabel}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -882,11 +884,11 @@ export function Dashboard({
                           <td>{r.customer}</td>
                           <td>{r.status}</td>
                           <td>{r.reference}</td>
-                          <td>{fmtDate(r.created)}</td>
+                          <td>{r.created ? fmtDate(r.created) : missingValueLabel}</td>
                           <td>{r.shipMethod}</td>
                           <td>{r.carrier}</td>
-                          <td>{fmtDate(r.scheduleDate)}</td>
-                          <td>{fmtDate(r.mabd)}</td>
+                          <td>{r.scheduleDate ? fmtDate(r.scheduleDate) : missingValueLabel}</td>
+                          <td>{r.mabd ? fmtDate(r.mabd) : missingValueLabel}</td>
                         </tr>
                       ))}
                     </tbody>

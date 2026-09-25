@@ -1448,6 +1448,31 @@
 })();
 </script>
 
+<script id="nightshift-unassigned-and-empty-labels">
+(function(){
+  if (window.__nightShiftUnassignedAndEmptyLabels) return;
+  window.__nightShiftUnassignedAndEmptyLabels = true;
+  function isNightShift(){ var active=document.querySelector(".report-tab.active"); return active && /Night Shift/i.test(active.textContent||""); }
+  function applyLabels(){
+    if(!isNightShift()) return;
+    document.querySelectorAll(".stat-card strong").forEach(function(value){ if(/^Pending$/i.test(value.textContent.trim())) value.textContent="—"; });
+    document.querySelectorAll("table").forEach(function(table){
+      var headers=Array.from(table.querySelectorAll("thead th")).map(function(th){ return String(th.textContent||"").trim(); });
+      var customerIdx=headers.findIndex(function(label){ return /^customer$/i.test(label); });
+      var emptyIndexes=headers.map(function(label,index){ return /entry ticket|check.?in|time in yard|created|schedule date|mabd/i.test(label) ? index : -1; }).filter(function(index){ return index>=0; });
+      table.querySelectorAll("tbody tr").forEach(function(row){
+        var cells=row.querySelectorAll("td");
+        if(customerIdx>=0 && cells[customerIdx] && /^Pending$/i.test(cells[customerIdx].textContent.trim())) cells[customerIdx].textContent="Unassigned";
+        emptyIndexes.forEach(function(index){ if(cells[index] && /^Pending$/i.test(cells[index].textContent.trim())) cells[index].textContent="—"; });
+      });
+    });
+  }
+  applyLabels();
+  document.addEventListener("click",function(){ setTimeout(applyLabels,0); setTimeout(applyLabels,300); },true);
+  setInterval(applyLabels,1000);
+})();
+</script>
+
 <script id="nightshift-title-count-and-filter">
 (function(){
   if (window.__nightShiftTitleCountAndFilter) return;

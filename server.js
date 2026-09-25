@@ -1008,7 +1008,7 @@ function nightShiftCustomerName(customer, customerId = '') {
 function nightShiftDisplayCustomer(customer, customerId = '') {
   const resolved = nightShiftCustomerName(customer, customerId);
   const normalized = normalizeWiseCode(resolved);
-  return !resolved || ['PENDING', 'UNASSIGNED', 'UNKNOWN'].includes(normalized) ? 'Pending' : resolved;
+  return !resolved || ['PENDING', 'UNASSIGNED', 'UNKNOWN'].includes(normalized) ? 'Unassigned' : resolved;
 }
 
 function getTaskAssignedAt(task) {
@@ -2615,8 +2615,7 @@ app.post(['/api/dashboard', '/api/dashboard/:variant'], requireAuth, async (req,
           ];
         }
         if (tab === 'nightShift') {
-          // Night Shift visible table: only rows with a non-blank resolved customer name.
-          // This matches the customer chip buttons shown in the UI.
+          // Night Shift visible table retains unassigned rows with a business-facing label.
           const nightShiftRows = result.inYardFullEquipment.rows.filter(e => {
             const c = String(e.customer || '').trim();
             return normalizeName(c) !== normalizeName('Night Shift — All FULL Trailers & Containers');
