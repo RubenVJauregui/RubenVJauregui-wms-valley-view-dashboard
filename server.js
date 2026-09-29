@@ -696,7 +696,7 @@ function isUnassignedEquipment(row) {
 function isNightShiftFullToOffloadEquipment(row) {
   const type = normalizeWiseCode(row.equipmentType || row.type || '');
   if (!isFullToOffloadStatus(row) || isUnassignedEquipment(row)) return false;
-  return type === 'CONTAINER' || type.includes('TRAILER');
+  return type === 'CONTAINER';
 }
 
 function isTrailerOrContainerEquipment(row) {

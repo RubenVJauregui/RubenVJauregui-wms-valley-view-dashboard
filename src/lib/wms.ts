@@ -19,10 +19,13 @@ export interface WmsPlannedOrder {
 
 export interface WmsInYardEquipment {
   equipmentNumber: string;
+  equipmentType: string;
   entryTicket: string;
   checkIn: string;
   timeInYard: string;
   customer: string;
+  status: string;
+  details: string;
 }
 
 export interface WmsDashboardData {
@@ -71,6 +74,13 @@ function normalizeName(value: string): string {
     .trim();
 }
 
+function normalizeWiseCode(value: string): string {
+  return String(value || "")
+    .toUpperCase()
+    .replace(/[^A-Z0-9]+/g, "_")
+    .replace(/^_+|_+$/g, "");
+}
+
 function isAssignedCustomer(value: string): boolean {
   const normalized = normalizeName(value);
   return Boolean(normalized) && !["PENDING", "UNASSIGNED", "UNKNOWN"].includes(normalized);
@@ -79,6 +89,14 @@ function isAssignedCustomer(value: string): boolean {
 function isEuromarketCustomer(value: string): boolean {
   const normalized = normalizeName(value);
   return normalized.includes("EUROMARKET") || normalized.includes("EURO MARKET");
+}
+
+function isNightShiftFullToOffloadContainer(row: WmsInYardEquipment): boolean {
+  const type = normalizeWiseCode(row.equipmentType);
+  const status = normalizeWiseCode(row.status);
+  const details = normalizeWiseCode(row.details);
+  return type === "CONTAINER" &&
+    (status === "FULL_TO_OFFLOAD" || details === "FULL_TO_OFFLOAD");
 }
 
 async function wmsGet<T>(
@@ -321,6 +339,7 @@ export async function searchInYardEquipment(
       equipmentNumber: String(
         e.equipmentNumber ?? e.equipment_id ?? e.equipmentId ?? ""
       ),
+      equipmentType: String(e.equipmentType ?? e.type ?? ""),
       entryTicket: String(
         e.entryTicket ?? e.entry_ticket ?? e.ticketId ?? e.id ?? e.entryId ?? ""
       ),
@@ -331,6 +350,8 @@ export async function searchInYardEquipment(
       customer: String(
         e.customer ?? e.customerName ?? e.customerId ?? ""
       ),
+      status: String(e.equipmentStatus ?? e.status ?? ""),
+      details: String(e.equipmentOperationStatus ?? e.details ?? e.operationStatus ?? ""),
     }));
 
     return { rows, supported: true };
@@ -590,7 +611,11 @@ export async function loadDashboard(
   );
   const customerSet = Array.from(customerNames).map((name) => ({ name }));
   const inYardRows = tab === "nightShift"
-    ? inYard.rows.filter((row) => isAssignedCustomer(row.customer) && !isEuromarketCustomer(row.customer))
+    ? inYard.rows.filter((row) =>
+        isNightShiftFullToOffloadContainer(row) &&
+        isAssignedCustomer(row.customer) &&
+        !isEuromarketCustomer(row.customer)
+      )
     : inYard.rows;
 
   return {

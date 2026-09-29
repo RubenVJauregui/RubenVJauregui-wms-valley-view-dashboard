@@ -30,10 +30,13 @@ interface PlannedOrder {
 
 interface InYardEquipment {
   equipmentNumber: string;
+  equipmentType?: string;
   entryTicket: string;
   checkIn: string;
   timeInYard: string;
   customer: string;
+  status?: string;
+  details?: string;
 }
 
 interface EvelynPivotRow {
@@ -108,6 +111,18 @@ function normalizeCustomerNameForCount(value: string): string {
 function isAssignedNightShiftCustomer(value: string): boolean {
   const normalized = normalizeCustomerNameForCount(value);
   return Boolean(normalized) && !["PENDING", "UNASSIGNED", "UNKNOWN"].includes(normalized);
+}
+
+function isNightShiftFullToOffloadContainer(row: InYardEquipment): boolean {
+  const type = normalizeCustomerNameForCount(row.equipmentType || "");
+  const status = normalizeCustomerNameForCount(row.status || "");
+  const details = normalizeCustomerNameForCount(row.details || "");
+  const customer = normalizeCustomerNameForCount(row.customer || "");
+  const isEuroMarket = customer.includes("EUROMARKET") || customer.includes("EURO MARKET");
+  return type === "CONTAINER" &&
+    (status === "FULL TO OFFLOAD" || details === "FULL TO OFFLOAD") &&
+    isAssignedNightShiftCustomer(row.customer) &&
+    !isEuroMarket;
 }
 
 function fmtTimeAgo(iso: string): string {
@@ -467,7 +482,7 @@ export function Dashboard({
   const inYardRows = useMemo(
     () =>
       activeTab === "nightShift"
-        ? sourceInYardRows.filter((row) => isAssignedNightShiftCustomer(row.customer))
+        ? sourceInYardRows.filter(isNightShiftFullToOffloadContainer)
         : sourceInYardRows,
     [activeTab, sourceInYardRows]
   );

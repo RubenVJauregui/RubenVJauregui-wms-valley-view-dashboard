@@ -1493,11 +1493,13 @@
     if(!table) return;
     var headers=Array.from(table.querySelectorAll('thead th'));
     var customerIdx=headers.findIndex(function(th){ return /customer/i.test(th.textContent||''); });
+    var typeIdx=headers.findIndex(function(th){ return /^type$/i.test(String(th.textContent||'').trim()); });
     var visible=0;
     table.querySelectorAll('tbody tr').forEach(function(tr){
       var cells=tr.querySelectorAll('td');
       var customer=customerIdx>=0 && cells[customerIdx] ? cells[customerIdx].textContent : '';
-      if(norm(customer)===norm(titleText) || !allowedCustomer(customer)){
+      var type=typeIdx>=0 && cells[typeIdx] ? cells[typeIdx].textContent : '';
+      if(norm(customer)===norm(titleText) || !allowedCustomer(customer) || (typeIdx>=0 && norm(type)!=='CONTAINER')){
         tr.style.display='none';
       } else {
         tr.style.display='';
@@ -1565,17 +1567,19 @@
     if(!table) return;
     var headers=Array.from(table.querySelectorAll('thead th'));
     var customerIdx=headers.findIndex(function(th){ return /customer/i.test(th.textContent||''); });
+    var typeIdx=headers.findIndex(function(th){ return /^type$/i.test(String(th.textContent||'').trim()); });
     if(customerIdx<0) return;
     var counts={};
     var rows=Array.from(table.querySelectorAll('tbody tr'));
     rows.forEach(function(tr){
       var cells=tr.querySelectorAll('td');
       var customer=cells[customerIdx] ? cells[customerIdx].textContent.trim() : '';
+      var type=typeIdx>=0 && cells[typeIdx] ? cells[typeIdx].textContent.trim() : '';
       if(norm(customer)===norm(titleText)){
         tr.style.display='none';
         return;
       }
-      if(!allowedCustomer(customer)){
+      if(!allowedCustomer(customer) || (typeIdx>=0 && norm(type)!=='CONTAINER')){
         tr.style.display='none';
         return;
       }
@@ -1587,7 +1591,8 @@
     rows.forEach(function(tr){
       var cells=tr.querySelectorAll('td');
       var customer=cells[customerIdx] ? cells[customerIdx].textContent.trim() : '';
-      var show = norm(customer)!==norm(titleText) && allowedCustomer(customer) && (selectedCustomer === 'ALL' || norm(customer) === selectedCustomer);
+      var type=typeIdx>=0 && cells[typeIdx] ? cells[typeIdx].textContent.trim() : '';
+      var show = norm(customer)!==norm(titleText) && allowedCustomer(customer) && (typeIdx<0 || norm(type)==='CONTAINER') && (selectedCustomer === 'ALL' || norm(customer) === selectedCustomer);
       tr.style.display=show ? '' : 'none';
       if(show) visible++;
     });
@@ -1769,14 +1774,18 @@
   function isSection1Title(text){text=String(text||'').toUpperCase();return text.indexOf('SECTION 1')>=0&&text.indexOf('IN-YARD FULL EQUIPMENT')>=0;}
   function section1Sections(){return Array.from(document.querySelectorAll('h2,h3')).map(function(head){if(!isSection1Title(head.textContent))return null;var n=head;while(n&&n!==document.body){if(n.querySelector&&n.querySelector('table'))return n;n=n.parentElement;}return null;}).filter(Boolean);}
   function customerColumn(table){return Array.from(table.querySelectorAll('thead th')).findIndex(function(th){return /customer/i.test(th.textContent||'');});}
+  function typeColumn(table){return Array.from(table.querySelectorAll('thead th')).findIndex(function(th){return /^type$/i.test(String(th.textContent||'').trim());});}
+  function statusColumn(table){return Array.from(table.querySelectorAll('thead th')).findIndex(function(th){return /^status$/i.test(String(th.textContent||'').trim());});}
+  function detailsColumn(table){return Array.from(table.querySelectorAll('thead th')).findIndex(function(th){return /detail|op status/i.test(String(th.textContent||'').trim());});}
+  function excludedNightShiftCustomer(key){return !key||key==='UNASSIGNED'||key==='PENDING'||key==='UNKNOWN'||key.indexOf('EUROMARKET')>=0||key.indexOf('EURO MARKET')>=0||key.indexOf('EUROMAERKET')>=0;}
   function applySection(section){
-    var table=section.querySelector('table');if(!table)return;var idx=customerColumn(table);if(idx<0)return;
+    var table=section.querySelector('table');if(!table)return;var idx=customerColumn(table);if(idx<0)return;var typeIdx=typeColumn(table);var statusIdx=statusColumn(table);var detailsIdx=detailsColumn(table);
     var tbody=table.querySelector('tbody');if(!tbody)return;var rows=Array.from(tbody.querySelectorAll('tr'));
     var counts={},names={};
     var hideUnassigned=isNightShift();var unassignedKey=norm('Unassigned');
-    rows.forEach(function(tr){var cells=tr.querySelectorAll('td');var name=clean(cells[idx]?cells[idx].textContent:'')||'Pending';var key=norm(name);if(!key||(hideUnassigned&&(key===unassignedKey||key==='PENDING'||key==='UNKNOWN')))return;counts[key]=(counts[key]||0)+1;names[key]=names[key]||name;});
+    rows.forEach(function(tr){var cells=tr.querySelectorAll('td');var name=clean(cells[idx]?cells[idx].textContent:'')||'Pending';var key=norm(name);var type=typeIdx>=0&&cells[typeIdx]?norm(cells[typeIdx].textContent):'';var status=statusIdx>=0&&cells[statusIdx]?norm(cells[statusIdx].textContent):'';var details=detailsIdx>=0&&cells[detailsIdx]?norm(cells[detailsIdx].textContent):'';var invalidOperation=(statusIdx>=0||detailsIdx>=0)&&status!=='FULL TO OFFLOAD'&&details!=='FULL TO OFFLOAD';if(!key||(hideUnassigned&&(excludedNightShiftCustomer(key)||(typeIdx>=0&&type!=='CONTAINER')||invalidOperation)))return;counts[key]=(counts[key]||0)+1;names[key]=names[key]||name;});
     var selected=selectedBySection.get(section)||'ALL';if(selected!=='ALL'&&(!counts[selected]||(hideUnassigned&&selected===unassignedKey)))selected='ALL';selectedBySection.set(section,selected);
-    rows.forEach(function(tr){var cells=tr.querySelectorAll('td');var key=norm(clean(cells[idx]?cells[idx].textContent:'')||'Pending');var excluded=hideUnassigned&&(key===unassignedKey||key==='PENDING'||key==='UNKNOWN');tr.style.display=!excluded&&(selected==='ALL'||key===selected)?'':'none';});
+    rows.forEach(function(tr){var cells=tr.querySelectorAll('td');var key=norm(clean(cells[idx]?cells[idx].textContent:'')||'Pending');var type=typeIdx>=0&&cells[typeIdx]?norm(cells[typeIdx].textContent):'';var status=statusIdx>=0&&cells[statusIdx]?norm(cells[statusIdx].textContent):'';var details=detailsIdx>=0&&cells[detailsIdx]?norm(cells[detailsIdx].textContent):'';var invalidOperation=(statusIdx>=0||detailsIdx>=0)&&status!=='FULL TO OFFLOAD'&&details!=='FULL TO OFFLOAD';var excluded=hideUnassigned&&(excludedNightShiftCustomer(key)||(typeIdx>=0&&type!=='CONTAINER')||invalidOperation);tr.style.display=!excluded&&(selected==='ALL'||key===selected)?'':'none';});
     var old=section.querySelector('.section1-equipment-filter-buttons');if(old)old.remove();
     if(!Object.keys(counts).length)return;
     var wrap=document.createElement('div');wrap.className='section1-equipment-filter-buttons';
