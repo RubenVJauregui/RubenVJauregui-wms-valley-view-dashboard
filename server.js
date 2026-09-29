@@ -686,14 +686,17 @@ function isUnassignedEquipment(row) {
   const customerName = equipmentCustomerName(row);
   const customerId = equipmentCustomerId(row);
   const normalizedName = normalizeWiseCode(customerName);
-  return (!customerName && !customerId) || ['PENDING', 'UNASSIGNED', 'UNKNOWN'].includes(normalizedName);
+  const normalizedId = normalizeWiseCode(customerId);
+  const unassignedValues = ['PENDING', 'UNASSIGNED', 'UNKNOWN'];
+  return (!customerName && !customerId) ||
+    unassignedValues.includes(normalizedName) ||
+    unassignedValues.includes(normalizedId);
 }
 
 function isNightShiftFullToOffloadEquipment(row) {
   const type = normalizeWiseCode(row.equipmentType || row.type || '');
-  if (!isFullToOffloadStatus(row)) return false;
-  if (type === 'CONTAINER') return true;
-  return type.includes('TRAILER') && isUnassignedEquipment(row);
+  if (!isFullToOffloadStatus(row) || isUnassignedEquipment(row)) return false;
+  return type === 'CONTAINER' || type.includes('TRAILER');
 }
 
 function isTrailerOrContainerEquipment(row) {
@@ -2615,10 +2618,13 @@ app.post(['/api/dashboard', '/api/dashboard/:variant'], requireAuth, async (req,
           ];
         }
         if (tab === 'nightShift') {
-          // Night Shift visible table retains unassigned rows with a business-facing label.
+          // Night Shift visible table includes assigned-customer equipment only.
           const nightShiftRows = result.inYardFullEquipment.rows.filter(e => {
             const c = String(e.customer || '').trim();
-            return normalizeName(c) !== normalizeName('Night Shift — All FULL Trailers & Containers');
+            const normalizedCustomer = normalizeWiseCode(c);
+            return c &&
+              !['PENDING', 'UNASSIGNED', 'UNKNOWN'].includes(normalizedCustomer) &&
+              normalizeName(c) !== normalizeName('Night Shift — All FULL Trailers & Containers');
           });
           const sortedNightShiftRows = [...nightShiftRows].sort((a, b) => {
             const at = new Date(a.checkIn || a.gateCheckInTime || a.createdTime || 0).getTime();

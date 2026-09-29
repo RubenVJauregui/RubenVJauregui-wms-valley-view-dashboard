@@ -71,6 +71,16 @@ function normalizeName(value: string): string {
     .trim();
 }
 
+function isAssignedCustomer(value: string): boolean {
+  const normalized = normalizeName(value);
+  return Boolean(normalized) && !["PENDING", "UNASSIGNED", "UNKNOWN"].includes(normalized);
+}
+
+function isEuromarketCustomer(value: string): boolean {
+  const normalized = normalizeName(value);
+  return normalized.includes("EUROMARKET") || normalized.includes("EURO MARKET");
+}
+
 async function wmsGet<T>(
   path: string,
   token: string,
@@ -579,6 +589,9 @@ export async function loadDashboard(
     plannedRows.map((r) => r.customer).filter(Boolean)
   );
   const customerSet = Array.from(customerNames).map((name) => ({ name }));
+  const inYardRows = tab === "nightShift"
+    ? inYard.rows.filter((row) => isAssignedCustomer(row.customer) && !isEuromarketCustomer(row.customer))
+    : inYard.rows;
 
   return {
     title: facilityName,
@@ -594,8 +607,8 @@ export async function loadDashboard(
     },
     inYardFullEquipment: {
       supported: inYard.supported,
-      rows: inYard.rows,
-      candidateCount: inYard.rows.length,
+      rows: inYardRows,
+      candidateCount: inYardRows.length,
     },
   };
 }

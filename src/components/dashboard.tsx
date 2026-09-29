@@ -105,6 +105,11 @@ function normalizeCustomerNameForCount(value: string): string {
     .trim();
 }
 
+function isAssignedNightShiftCustomer(value: string): boolean {
+  const normalized = normalizeCustomerNameForCount(value);
+  return Boolean(normalized) && !["PENDING", "UNASSIGNED", "UNKNOWN"].includes(normalized);
+}
+
 function fmtTimeAgo(iso: string): string {
   if (!iso) return "";
   const d = new Date(iso);
@@ -458,7 +463,14 @@ export function Dashboard({
     [customerOrderCountMap]
   );
 
-  const inYardRows = data?.inYardFullEquipment?.rows ?? [];
+  const sourceInYardRows = data?.inYardFullEquipment?.rows ?? [];
+  const inYardRows = useMemo(
+    () =>
+      activeTab === "nightShift"
+        ? sourceInYardRows.filter((row) => isAssignedNightShiftCustomer(row.customer))
+        : sourceInYardRows,
+    [activeTab, sourceInYardRows]
+  );
   const yardSupported = data?.inYardFullEquipment?.supported ?? false;
   const missingValueLabel = activeTab === "nightShift" ? "—" : "Pending";
   const missingCustomerLabel = activeTab === "nightShift" ? "Unassigned" : "Pending";
