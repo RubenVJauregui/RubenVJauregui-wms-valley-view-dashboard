@@ -477,6 +477,15 @@ export function Dashboard({
       }))
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   }, [inYardRows, missingCustomerLabel]);
+  const equipmentCustomerChips = useMemo(
+    () =>
+      equipmentCustomerSet.filter(
+        (customer) =>
+          activeTab !== "nightShift" ||
+          normalizeCustomerNameForCount(customer.name) !== normalizeCustomerNameForCount("Unassigned")
+      ),
+    [activeTab, equipmentCustomerSet]
+  );
   const filteredInYardRows = useMemo(() => {
     if (!selectedEquipmentCustomer) return inYardRows;
     const selectedKey = normalizeCustomerNameForCount(selectedEquipmentCustomer);
@@ -488,11 +497,11 @@ export function Dashboard({
   useEffect(() => {
     if (!selectedEquipmentCustomer) return;
     const selectedKey = normalizeCustomerNameForCount(selectedEquipmentCustomer);
-    const stillExists = equipmentCustomerSet.some(
+    const stillExists = equipmentCustomerChips.some(
       (c) => normalizeCustomerNameForCount(c.name) === selectedKey
     );
     if (!stillExists) setSelectedEquipmentCustomer(null);
-  }, [equipmentCustomerSet, selectedEquipmentCustomer]);
+  }, [equipmentCustomerChips, selectedEquipmentCustomer]);
 
   const handleSort = (key: string) => {
     if (sortKey === key) setSortAsc(!sortAsc);
@@ -703,7 +712,7 @@ export function Dashboard({
                 >
                   All <span className="chip-count">({inYardRows.length})</span>
                 </button>
-                {equipmentCustomerSet.map((c) => (
+                {equipmentCustomerChips.map((c) => (
                   <button
                     key={c.name}
                     className={`chip ${
