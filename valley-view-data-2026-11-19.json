@@ -1,0 +1,2915 @@
+{
+  "run": 47,
+  "pull_time": "2026-11-19T06:25:50-0800",
+  "timestamp": "2026-11-19T14:25:50.809Z",
+  "facility": "LT_F1 (Valley View)",
+  "tenant": "LT",
+  "timezone": "America/Los_Angeles",
+  "source": "WISE (WMS API)",
+  "pick_tasks": {
+    "total_active": 765,
+    "by_status": {
+      "NEW": 729,
+      "IN_PROGRESS": 36
+    },
+    "by_pick_type": {
+      "PIECE_PICK": 329,
+      "CASE_PICK": 317,
+      "PALLET_PICK": 118,
+      "NONE": 1
+    },
+    "by_assignee_top15": {
+      "RUFINO MUNGUIA": 198,
+      "Orgain Outbound BP": 106,
+      "JUAN DUNNO IV": 76,
+      "EVELYN AGUIRRE": 56,
+      "LILIANA CURENO": 54,
+      "Ruany Preciado": 47,
+      "DIANA SORTO": 33,
+      "VitaCoco Outbound": 31,
+      "MARIA PEREZ": 26,
+      "LUIS HINOJOSA": 13,
+      "MARTIN MUNGUIA": 12,
+      "ANDRES MARTINEZ": 11,
+      "DEYSI SALVADOR": 10,
+      "DIANA PINZON": 6,
+      "ERICK OLMEDO": 6
+    },
+    "by_customer_top15": {
+      "ORG-655875": 212,
+      "ORG-655338": 115,
+      "ORG-685351": 76,
+      "ORG-723580": 56,
+      "ORG-714892": 42,
+      "ORG-34818": 38,
+      "ORG-214099": 36,
+      "ORG-34557": 32,
+      "ORG-616507": 26,
+      "ORG-780772": 22,
+      "ORG-646997": 14,
+      "ORG-754962": 13,
+      "ORG-606771": 9,
+      "ORG-738412": 9,
+      "ORG-368834": 8
+    },
+    "active_order_plans": [
+      {
+        "orderPlanId": "PLAN-5107416",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Ruany Preciado",
+        "taskCount": 42,
+        "orderCount": 42
+      },
+      {
+        "orderPlanId": "PLAN-5106850",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 36,
+        "orderCount": 36
+      },
+      {
+        "orderPlanId": "PLAN-5106857",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA SORTO",
+        "taskCount": 32,
+        "orderCount": 32
+      },
+      {
+        "orderPlanId": "PLAN-5105678",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 29,
+        "orderCount": 29
+      },
+      {
+        "orderPlanId": "PLAN-5107084",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 29,
+        "orderCount": 29
+      },
+      {
+        "orderPlanId": "PLAN-5107402",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 23,
+        "orderCount": 23
+      },
+      {
+        "orderPlanId": "PLAN-5106199",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 20,
+        "orderCount": 20
+      },
+      {
+        "orderPlanId": "PLAN-5107480",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 18,
+        "orderCount": 18
+      },
+      {
+        "orderPlanId": "PLAN-5107478",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 16,
+        "orderCount": 16
+      },
+      {
+        "orderPlanId": "PLAN-5104893",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 13,
+        "orderCount": 13
+      },
+      {
+        "orderPlanId": "PLAN-5105930",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 13,
+        "orderCount": 13
+      },
+      {
+        "orderPlanId": "PLAN-5107496",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 13,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5104270",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 10,
+        "orderCount": 10
+      },
+      {
+        "orderPlanId": "PLAN-5107500",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "ANDRES MARTINEZ",
+        "taskCount": 9,
+        "orderCount": 9
+      },
+      {
+        "orderPlanId": "PLAN-5107019",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 9,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107472",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 8,
+        "orderCount": 20
+      },
+      {
+        "orderPlanId": "PLAN-5105720",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 8,
+        "orderCount": 8
+      },
+      {
+        "orderPlanId": "PLAN-5106524",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 8,
+        "orderCount": 8
+      },
+      {
+        "orderPlanId": "PLAN-5107470",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 7,
+        "orderCount": 94
+      },
+      {
+        "orderPlanId": "PLAN-5105128",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 7,
+        "orderCount": 7
+      },
+      {
+        "orderPlanId": "PLAN-5105133",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 7,
+        "orderCount": 7
+      },
+      {
+        "orderPlanId": "PLAN-5107494",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 7,
+        "orderCount": 7
+      },
+      {
+        "orderPlanId": "PLAN-5105477",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 6,
+        "orderCount": 6
+      },
+      {
+        "orderPlanId": "PLAN-5107465",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 6,
+        "orderCount": 6
+      },
+      {
+        "orderPlanId": "PLAN-5107482",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 6,
+        "orderCount": 6
+      },
+      {
+        "orderPlanId": "PLAN-5107483",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 6,
+        "orderCount": 6
+      },
+      {
+        "orderPlanId": "PLAN-5105280",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 6,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107471",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 5,
+        "orderCount": 29
+      },
+      {
+        "orderPlanId": "PLAN-5104588",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5105091",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5105129",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5105834",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "MIXED",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5106086",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5106735",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5106995",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "MIXED",
+        "assignee": "LUIS HINOJOSA",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5107151",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5107322",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5107485",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 5,
+        "orderCount": 5
+      },
+      {
+        "orderPlanId": "PLAN-5107156",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 5,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107428",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 4,
+        "orderCount": 4
+      },
+      {
+        "orderPlanId": "PLAN-5107481",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "MIXED",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 4,
+        "orderCount": 4
+      },
+      {
+        "orderPlanId": "PLAN-5107491",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "MIXED",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 4,
+        "orderCount": 4
+      },
+      {
+        "orderPlanId": "PLAN-5107499",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Abigail Garin",
+        "taskCount": 4,
+        "orderCount": 4
+      },
+      {
+        "orderPlanId": "PLAN-5107058",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 4,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107122",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 4,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105498",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LUIS HINOJOSA",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5105948",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5106225",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5106228",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5106619",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5107086",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5107457",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "NAZARETH CASTILLO ISLAS",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5107461",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5107464",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "ERICK OLMEDO",
+        "taskCount": 3,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5107082",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 3,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107299",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 3,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107301",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 3,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107302",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 3,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107304",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 3,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5104046",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "MIXED",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5104511",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5104865",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5105119",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5105343",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5105415",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5105690",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5105738",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5106054",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VIELKA GUTIERREZ",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5106203",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5106722",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5106801",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5106964",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107053",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "CANDY MENDEZ",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107255",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107362",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107489",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Nanci Viviana Rosas",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107505",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "julian rios",
+        "taskCount": 2,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5106241",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 2,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107306",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 2,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107318",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 2,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107503",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "julian rios",
+        "taskCount": 1,
+        "orderCount": 36
+      },
+      {
+        "orderPlanId": "PLAN-5107512",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "LUCINA DIAZ",
+        "taskCount": 1,
+        "orderCount": 31
+      },
+      {
+        "orderPlanId": "PLAN-5107507",
+        "pickType": "CASE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "Alfredo Sanchez",
+        "taskCount": 1,
+        "orderCount": 30
+      },
+      {
+        "orderPlanId": "PLAN-5107513",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA PINZON",
+        "taskCount": 1,
+        "orderCount": 28
+      },
+      {
+        "orderPlanId": "PLAN-5107514",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA PINZON",
+        "taskCount": 1,
+        "orderCount": 28
+      },
+      {
+        "orderPlanId": "PLAN-5107515",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA PINZON",
+        "taskCount": 1,
+        "orderCount": 28
+      },
+      {
+        "orderPlanId": "PLAN-5107516",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA PINZON",
+        "taskCount": 1,
+        "orderCount": 28
+      },
+      {
+        "orderPlanId": "PLAN-5107517",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA PINZON",
+        "taskCount": 1,
+        "orderCount": 28
+      },
+      {
+        "orderPlanId": "PLAN-5107510",
+        "pickType": "NONE",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "MARTHA OLVERA",
+        "taskCount": 1,
+        "orderCount": 26
+      },
+      {
+        "orderPlanId": "PLAN-5107509",
+        "pickType": "CASE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Alfredo Sanchez",
+        "taskCount": 1,
+        "orderCount": 23
+      },
+      {
+        "orderPlanId": "PLAN-5107504",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "julian rios",
+        "taskCount": 1,
+        "orderCount": 21
+      },
+      {
+        "orderPlanId": "PLAN-5107479",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA SORTO",
+        "taskCount": 1,
+        "orderCount": 14
+      },
+      {
+        "orderPlanId": "PLAN-5107518",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DIANA PINZON",
+        "taskCount": 1,
+        "orderCount": 13
+      },
+      {
+        "orderPlanId": "PLAN-5107508",
+        "pickType": "CASE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "Alfredo Sanchez",
+        "taskCount": 1,
+        "orderCount": 9
+      },
+      {
+        "orderPlanId": "PLAN-5107520",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "Alfredo Sanchez",
+        "taskCount": 1,
+        "orderCount": 9
+      },
+      {
+        "orderPlanId": "PLAN-5107523",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "FABRICIO BARSALLO",
+        "taskCount": 1,
+        "orderCount": 9
+      },
+      {
+        "orderPlanId": "PLAN-5107506",
+        "pickType": "CASE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "Guillermo  Terrazas",
+        "taskCount": 1,
+        "orderCount": 8
+      },
+      {
+        "orderPlanId": "PLAN-5107522",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "FABRICIO BARSALLO",
+        "taskCount": 1,
+        "orderCount": 7
+      },
+      {
+        "orderPlanId": "PLAN-5107519",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTHA OLVERA",
+        "taskCount": 1,
+        "orderCount": 4
+      },
+      {
+        "orderPlanId": "PLAN-5107525",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "VIELKA GUTIERREZ",
+        "taskCount": 1,
+        "orderCount": 4
+      },
+      {
+        "orderPlanId": "PLAN-5107449",
+        "pickType": "CASE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "PATRICIA MARTINEZ",
+        "taskCount": 1,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5107527",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JENNIFER RICO",
+        "taskCount": 1,
+        "orderCount": 3
+      },
+      {
+        "orderPlanId": "PLAN-5107459",
+        "pickType": "CASE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "PATRICIA MARTINEZ",
+        "taskCount": 1,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5107524",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "FABRICIO BARSALLO",
+        "taskCount": 1,
+        "orderCount": 2
+      },
+      {
+        "orderPlanId": "PLAN-5101202",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "GABRIEL MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5101861",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5103031",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LUIS HINOJOSA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5104232",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LUIS HINOJOSA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5104421",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "Jose Vazquez",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5104450",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Ruany Preciado",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5104474",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "GABRIEL MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105090",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105100",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105123",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "CANDY MENDEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105195",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105245",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "GABRIEL CORNEJO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105259",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105260",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105272",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105288",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105386",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105402",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DAVID MENDOZA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105413",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105414",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105417",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Mike Mitchell",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105535",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105619",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105666",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105671",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105693",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "ERICK OLMEDO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105695",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "DAVID MENDOZA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105735",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105773",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105774",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LUIS HINOJOSA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105788",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LUIS HINOJOSA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105856",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105859",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105894",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "hanna gonzalez",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5105958",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "CANDY MENDEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106033",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106057",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "VIELKA GUTIERREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106080",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106081",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106082",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106083",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106085",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106087",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106150",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106599",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "JULIO CESAR Alvarado",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106607",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106612",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106654",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106670",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106695",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106696",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106736",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106764",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "Angel Perez",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106821",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RAMON SICAIROS MORALES",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106822",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106824",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LUIS VELAZQUEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106825",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "RENATO ROSALES GARCIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106829",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "SILVANO SERTORIO HERNANDEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106858",
+        "pickType": "CASE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106859",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "ERICK OLMEDO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106935",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LUIS HINOJOSA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106946",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106951",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106953",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106954",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106956",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106960",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106962",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARIA PEREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106965",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5106966",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "EFRAIN GONZALEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107020",
+        "pickType": "CASE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107040",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107041",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107056",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107057",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107059",
+        "pickType": "CASE_PICK",
+        "pickMethod": "BATCH_ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Orgain Outbound BP",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107085",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107088",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107091",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "FELIPE RIVERA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107098",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107099",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107101",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Unassigned",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107102",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107109",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107121",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "ANDRES MARTINEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107126",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107131",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107137",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107138",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "Ruany Preciado",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107139",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JULIO CESAR Alvarado",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107143",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107144",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107145",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107147",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Ruany Preciado",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107148",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LENIN OSORIO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107150",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107152",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107154",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107187",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "LILIANA CURENO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107253",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107257",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "LENIN OSORIO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107268",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "SEBASTIAN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107269",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107270",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107273",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107285",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "Angel Perez",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107286",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "JUAN DUNNO IV",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107287",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107288",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107289",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107290",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107291",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107292",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107293",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107294",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107295",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107296",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107297",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107298",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107300",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107303",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107305",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107307",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107347",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107349",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107352",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107353",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107354",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107355",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107356",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107357",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107358",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107359",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Ruany Preciado",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107360",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107361",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107363",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107364",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107365",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107367",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "ERICK MONTERROSA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107368",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "MARTIN MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107380",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "VANESSA SOTO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107385",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107398",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107399",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107401",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107417",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107418",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "Alfredo Sanchez",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107420",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107429",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "DEYSI SALVADOR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107431",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "ASTRID NOEMI AGUILAR",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107433",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "IN_PROGRESS",
+        "assignee": "GABRIEL CORNEJO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107434",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107438",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107440",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107441",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107447",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RICARDO TAPIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107448",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107450",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107451",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107452",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107460",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VitaCoco Outbound",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107469",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Ruany Preciado",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107474",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107475",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RICARDO TAPIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107476",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Mike Mitchell",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107484",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Nanci Viviana Rosas",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107486",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107487",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Nanci Viviana Rosas",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107488",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "Nanci Viviana Rosas",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107492",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "RUFINO MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107495",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "PATRICIA MARTINEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107497",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "VIELKA GUTIERREZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107498",
+        "pickType": "PALLET_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "ERICK OLMEDO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107501",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "ANDRES MARTINEZ",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107511",
+        "pickType": "CASE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "NEW",
+        "assignee": "FABRICIO BARSALLO",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107521",
+        "pickType": "CASE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "GABRIEL MUNGUIA",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5107526",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "ORDER_PICK",
+        "status": "NEW",
+        "assignee": "EVELYN AGUIRRE",
+        "taskCount": 1,
+        "orderCount": 1
+      },
+      {
+        "orderPlanId": "PLAN-5104937",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "IN_PROGRESS",
+        "assignee": "VIELKA GUTIERREZ",
+        "taskCount": 1,
+        "orderCount": 0
+      },
+      {
+        "orderPlanId": "PLAN-5106535",
+        "pickType": "PIECE_PICK",
+        "pickMethod": "WAVE_PICK_BY_ITEM",
+        "status": "IN_PROGRESS",
+        "assignee": "jose amaya",
+        "taskCount": 1,
+        "orderCount": 0
+      }
+    ]
+  },
+  "load_tasks": {
+    "total_active": 69,
+    "by_status": {
+      "IN_PROGRESS": 59,
+      "NEW": 10
+    }
+  },
+  "receive_tasks": {
+    "total_active": 79,
+    "by_status": {
+      "IN_PROGRESS": 50,
+      "NEW": 29
+    }
+  },
+  "orders": {
+    "total_committed_planned": 1991,
+    "by_status": {
+      "PLANNED": 1216,
+      "COMMITTED": 774
+    },
+    "by_type": {
+      "DS": 1306,
+      "RG": 684
+    },
+    "by_customer_top15": {
+      "ORG-616507": 498,
+      "ORG-658391": 247,
+      "ORG-655875": 202,
+      "ORG-368834": 184,
+      "ORG-655338": 88,
+      "ORG-685351": 86,
+      "ORG-723580": 84,
+      "ORG-780772": 80,
+      "ORG-791851": 67,
+      "ORG-798965": 64,
+      "ORG-747717": 56,
+      "ORG-34818": 54,
+      "ORG-714892": 42,
+      "ORG-585450": 37,
+      "ORG-34557": 34
+    }
+  },
+  "receipts": {
+    "total_open": 1338,
+    "open_definition": "receipts in status IMPORTED (not yet received/closed)",
+    "by_customer_top10": {
+      "ORG-7564": 465,
+      "ORG-34557": 435,
+      "ORG-655338": 83,
+      "ORG-655875": 44,
+      "ORG-780772": 26,
+      "ORG-34818": 24,
+      "ORG-313396": 23,
+      "ORG-585450": 22,
+      "ORG-685351": 21,
+      "ORG-536926": 20
+    }
+  },
+  "bay4_docks": {
+    "total": 23,
+    "occupied": 10,
+    "empty": 13,
+    "docks": [
+      {
+        "name": "DOCK50",
+        "id": "570",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 1,
+        "activeReceiveTasks": 2,
+        "occupiedCustomerIds": [
+          "ORG-55783",
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK51",
+        "id": "554",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 1,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK52",
+        "id": "556",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 1,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK53",
+        "id": "552",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 1,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK54",
+        "id": "564",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 1,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK55",
+        "id": "560",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 1,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK56",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK57",
+        "id": "563",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 1,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK58",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK59",
+        "id": "571",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 1,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK60",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK61",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK62",
+        "id": "566",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 1,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK63",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK64",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK65",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK66",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK67",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK68",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK69",
+        "id": "578",
+        "spaceStatus": "OCCUPIED",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 1,
+        "occupiedCustomerIds": [
+          "ORG-655875"
+        ]
+      },
+      {
+        "name": "DOCK70",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK71",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      },
+      {
+        "name": "DOCK72",
+        "id": null,
+        "spaceStatus": "EMPTY",
+        "activeLoadTasks": 0,
+        "activeReceiveTasks": 0,
+        "occupiedCustomerIds": []
+      }
+    ]
+  },
+  "capture": {
+    "method": "Live WISE API pull on tenant LT, facility LT_F1, item-time-zone America/Los_Angeles. Active = statuses NEW + IN_PROGRESS. KPI totals are the API's own server-reported totalCount for each filtered query; top-N and order-plan breakdowns are computed over every record of the filtered population (paginated, retried, de-duplicated by task/order id).",
+    "endpoints": {
+      "pick_tasks": "POST /wms-bam/outbound/pick-task/search-by-paging",
+      "load_tasks": "POST /wms-bam/outbound/load-task/search-by-paging",
+      "receive_tasks": "POST /wms-bam/inbound/receive-task/search-by-paging",
+      "orders": "POST /wms/outbound/order/search-by-paging",
+      "receipts": "POST /wms-bam/inbound/receipt/search-by-paging"
+    },
+    "record_coverage": {
+      "pick_tasks": {
+        "records": 765,
+        "api_total_at_start": 765,
+        "coverage": 1
+      },
+      "load_tasks": {
+        "records": 69,
+        "api_total_at_start": 69,
+        "coverage": 1
+      },
+      "receive_tasks": {
+        "records": 79,
+        "api_total_at_start": 79,
+        "coverage": 1
+      },
+      "orders": {
+        "records": 1990,
+        "api_total_at_start": 1991,
+        "coverage": 0.9995
+      },
+      "receipts": {
+        "records": 1338,
+        "api_total_at_start": 1338,
+        "coverage": 1
+      }
+    },
+    "plan_notes": "active_order_plans groups the live active pick tasks by orderPlanId; status is MIXED when a plan's tasks span more than one status, and assignee is the plan's majority assignee.",
+    "bay4_note": "Bay 4 = DOCK50-DOCK72 (23 doors). Occupancy is derived from live active load and receive tasks reporting that dockName; a door is OCCUPIED when at least one active task is on it.",
+    "operator": "rjauregui (Ruben Jauregui)"
+  }
+}
