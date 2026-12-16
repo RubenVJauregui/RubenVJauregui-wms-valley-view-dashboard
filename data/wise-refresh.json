@@ -1,0 +1,342 @@
+{
+  "dashboard": "Valley View WMS Dashboard",
+  "dashboardUrl": "https://wms-valley-view-dashboard-68cacf.coolify.item.pub",
+  "dataSource": "WISE (WMS API https://unis.item.com/api)",
+  "dataFlow": "Production dashboard flow: POST /api/dashboard -> server.js requireAuth -> WISE WMS API, cache: no-store",
+  "tenantId": "LT",
+  "facilityId": "LT_F1",
+  "facilityName": "Valley View",
+  "timeZone": "America/Los_Angeles",
+  "pulledAt": "2026-12-16T14:48:21Z",
+  "latestRefreshedAt": "2026-12-16T14:48:18.078Z",
+  "tabs": {
+    "bay1": {
+      "title": "Team 1",
+      "reportType": "bay1",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:47:41.375Z",
+      "metrics": [
+        {
+          "label": "Total Planned",
+          "value": 655
+        },
+        {
+          "label": "Customers",
+          "value": 13
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 655
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "payloadSha256": "2d0675d2b8db615ae550e5f68bf84d6cf23be8d77dbe5fdb7c62e0a616e5b8bb"
+    },
+    "bay2": {
+      "title": "Team 2",
+      "reportType": "bay2Ecomm",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:47:45.003Z",
+      "metrics": [
+        {
+          "label": "Count of Order #",
+          "value": "651",
+          "sub": "WISE planned orders"
+        },
+        {
+          "label": "Sum of BASE QTY",
+          "value": "39080",
+          "sub": "WISE base quantity"
+        },
+        {
+          "label": "Past SLA",
+          "value": "518",
+          "sub": "Orders older than 24 hours"
+        },
+        {
+          "label": "Customers",
+          "value": "19",
+          "sub": "Team 2 customer set"
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 651
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 1
+      },
+      "payloadSha256": "eede4b5368454e54a845bc1bf763b1fefe2bf3488ac831029c1fc034414b4df3"
+    },
+    "bay3": {
+      "title": "Team 3",
+      "reportType": "bay3",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:47:49.446Z",
+      "metrics": [
+        {
+          "label": "Total Planned",
+          "value": 237
+        },
+        {
+          "label": "Customers",
+          "value": 5
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 237
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 6
+      },
+      "payloadSha256": "40143a60d93e23f3f287afb8a8420f7744ee3d4b24a0e1603a7ec2db2700b031"
+    },
+    "bay4": {
+      "title": "Team 4",
+      "reportType": "bay4",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:47:54.221Z",
+      "metrics": [
+        {
+          "label": "Total Planned",
+          "value": 175
+        },
+        {
+          "label": "Customers",
+          "value": 1
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 175
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 5
+      },
+      "payloadSha256": "ff5c0a5a7cae278000b4efc8676fbb4677a88b6f49ca1d87bd8467f6e0440f2a"
+    },
+    "bay5": {
+      "title": "Team 5",
+      "reportType": "bay5",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:47:56.983Z",
+      "metrics": [
+        {
+          "label": "Total Planned",
+          "value": 370
+        },
+        {
+          "label": "Customers",
+          "value": 5
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 370
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 1
+      },
+      "payloadSha256": "c5f14812ee70bb65b5b3d61ba0808e8e6002c5caf2ad95ac87f4b5780accc550"
+    },
+    "evelyn": {
+      "title": "Team 2 LTL",
+      "reportType": "evelynGreenPivot",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:48:00.091Z",
+      "metrics": [
+        {
+          "label": "Count of Order",
+          "value": "208"
+        },
+        {
+          "label": "Sum of BASE QTY",
+          "value": "436823"
+        },
+        {
+          "label": "Customers",
+          "value": "13"
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "payloadSha256": "a1a33725d27981a7a30be8eec3ea19eb7b22ff5309dd763e9778fe96b0bfce27"
+    },
+    "crateBarrel": {
+      "title": "Crate & Barrel Equipment",
+      "reportType": "crateEquipment",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:48:00.155Z",
+      "metrics": [
+        {
+          "label": "Equipment History",
+          "value": "151",
+          "sub": "WISE yard equipment"
+        },
+        {
+          "label": "Latest Activity",
+          "value": "151",
+          "sub": "Rows with gate check-in"
+        },
+        {
+          "label": "Customer",
+          "value": "Euromarket Designs",
+          "sub": "Crate & Barrel"
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "payloadSha256": "7f93ae4feef11ea3f1d74a3f9203e64b83841202601e9dededc6627e1ba7cb2d",
+      "crateEquipment": {
+        "rowCount": 151
+      }
+    },
+    "bpWorkload": {
+      "title": "B.P. Workload",
+      "reportType": "bpWorkload",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:48:01.447Z",
+      "metrics": [
+        {
+          "label": "Customers",
+          "value": "8",
+          "sub": "Configured BP workload customers"
+        },
+        {
+          "label": "Containers FULL",
+          "value": "6",
+          "sub": "Current WISE yard read"
+        },
+        {
+          "label": "New Orders",
+          "value": "109",
+          "sub": "2026-12-15"
+        },
+        {
+          "label": "Fillable Orders",
+          "value": "304",
+          "sub": "PLANNED orders"
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "payloadSha256": "d3c2764393f3c9dc9139027943ef02dadb24eee901186243a840733ebae2c5c6",
+      "bpWorkload": {
+        "keys": [
+          "definitions",
+          "facilityId",
+          "newOrdersWindow",
+          "pickedOrdersWindow",
+          "rows",
+          "supported",
+          "totals"
+        ]
+      }
+    },
+    "nightShift": {
+      "title": "Night Shift",
+      "reportType": "nightShift",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:48:11.344Z",
+      "metrics": [
+        {
+          "label": "Customers",
+          "value": "4",
+          "sub": "Night Shift customer set"
+        },
+        {
+          "label": "FULL Containers",
+          "value": "8",
+          "sub": "Not yet devanned"
+        }
+      ],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 1687
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 8
+      },
+      "payloadSha256": "fac17f8e6b8a5a6f6902dc8818ee6c5c69e9daaaaaf476fd4d5cde903e8f1c0e",
+      "nightShift": {
+        "rowCount": 8,
+        "customerCount": 4
+      }
+    },
+    "bay4AutoAssign": {
+      "title": "Rear Guard Shack",
+      "reportType": "bay4AutoAssign",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:48:17.922Z",
+      "metrics": [],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "payloadSha256": "df74a76bd7268ff08d6249b046c1aa5b77390474961131de05ff19205a9aefb9"
+    },
+    "frontGuardShack": {
+      "title": "Front Guard Shack",
+      "reportType": "frontGuardPaused",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:48:18.002Z",
+      "metrics": [],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "payloadSha256": "20e1ef51f0dcaaf659840796d3eb7e59fe8f4ee86e88e284f39566c29d4148ef"
+    },
+    "bay2AutoAssign": {
+      "title": "Team 2 Auto Assign",
+      "reportType": "bay2AutoAssign",
+      "httpStatus": 200,
+      "refreshedAt": "2026-12-16T14:48:18.078Z",
+      "metrics": [],
+      "plannedOrders": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "inYardFullEquipment": {
+        "supported": true,
+        "rowCount": 0
+      },
+      "payloadSha256": "8cd114da9ae05f62da267fd23a8cc02daf51b81fd9391209610549421550224e"
+    }
+  }
+}
