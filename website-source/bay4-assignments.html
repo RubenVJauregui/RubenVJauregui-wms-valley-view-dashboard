@@ -129,7 +129,7 @@
   </div>
   <div class="header-right">
     <span>GURUNANDA, LLC</span>
-    <span class="refresh-badge">WISE · Refreshed <span id="refreshedAt">2026-07-30T17:00 PDT</span></span>
+    <span class="refresh-badge">WISE · Refreshed <span id="refreshedAt">2026-12-16 07:34 PT</span></span>
   </div>
 </div>
 
@@ -137,51 +137,51 @@
 <div class="kpi-grid">
   <div class="kpi-card">
     <span>Total Doors Occupied</span>
-    <strong class="accent">23<span style="font-size:18px;font-weight:500">/23</span></strong>
-    <small>Bay 4 (DOCK50–DOCK72) — 100% occupied</small>
+    <strong class="accent">10<span style="font-size:18px;font-weight:500">/23</span></strong>
+    <small>Bay 4 (DOCK50–DOCK72) — 43.5% occupied</small>
   </div>
   <div class="kpi-card">
     <span>Active Doors</span>
-    <strong class="accent">5</strong>
-    <small>Currently in-progress activity</small>
+    <strong class="accent">11</strong>
+    <small>Doors carrying open work right now</small>
   </div>
   <div class="kpi-card">
-    <span>Load Tasks (All-Time)</span>
-    <strong>2,482</strong>
-    <small>Total across Bay 4 doors</small>
+    <span>Active Load Tasks</span>
+    <strong>4</strong>
+    <small>Open LOAD tasks on Bay 4 doors</small>
   </div>
   <div class="kpi-card">
-    <span>Receive Tasks (All-Time)</span>
-    <strong class="muted">2,470</strong>
-    <small>Total across Bay 4 doors</small>
+    <span>Active Receive Tasks</span>
+    <strong class="muted">10</strong>
+    <small>Open RECEIVE tasks on Bay 4 doors</small>
   </div>
   <div class="kpi-card">
     <span>Inbound vs Outbound Mix</span>
     <strong style="font-size:22px;">
-      <span style="color:#a78bfa">50.1%</span> / <span style="color:#06b6d4">49.9%</span>
+      <span style="color:#06b6d4">24.2%</span> / <span style="color:#a78bfa">75.8%</span>
     </strong>
-    <small>Load (2,482) vs Receive (2,470)</small>
+    <small>23 IN vs 72 OUT scheduled — 2026-12-16 PT</small>
     <div class="bar-wrap">
       <div style="display:flex;height:100%;">
-        <div class="bar-fill bar-outbound" style="width:50.1%"></div>
-        <div class="bar-fill bar-inbound" style="width:49.9%"></div>
+        <div class="bar-fill bar-inbound" style="width:24.2%"></div>
+        <div class="bar-fill bar-outbound" style="width:75.8%"></div>
       </div>
     </div>
   </div>
   <div class="kpi-card">
     <span>Outbound Orders</span>
-    <strong>200</strong>
-    <small>194 PLANNED · 6 OPEN — 0 loaded</small>
+    <strong>174</strong>
+    <small>GURUNANDA orders at status PLANNED</small>
   </div>
   <div class="kpi-card">
     <span>% Scheduled Outbounds Loaded</span>
-    <strong>0%</strong>
-    <small>200 orders — none yet loaded today</small>
+    <strong>2.8%</strong>
+    <small>2 of 72 outbound loads at SHIPPED / LOADED</small>
   </div>
   <div class="kpi-card">
     <span>% Scheduled Inbounds Received</span>
-    <strong class="muted">—</strong>
-    <small>Appointment API unavailable</small>
+    <strong class="muted">0.0%</strong>
+    <small>0 of 23 at RECEIVED / CLOSED · 17.4% incl. IN_PROGRESS</small>
   </div>
 </div>
 
@@ -194,8 +194,8 @@
 <!-- ASSIGNED ACTIVITY: Arnulfo LIVE_LOAD -->
 <div class="panel">
   <div class="panel-header">
-    <h2>Assigned Activity — Guru Live Load · Arnulfo Munguia</h2>
-    <span class="badge">264 tasks · 1 active</span>
+    <h2>Assigned Activity — Guru Live Out / In · Arnulfo Munguia</h2>
+    <span class="badge">2 transactions · 2 live</span>
   </div>
   <div class="table-wrap">
     <table>
@@ -210,12 +210,28 @@
         </tr>
       </thead>
       <tbody id="arnulfo-live-table">
+          <tr>
+            <td><strong>TASK-5448218</strong></td>
+            <td><span class="status-pill status-progress">IN PROGRESS</span></td>
+            <td>DOCK53</td>
+            <td>DN-3586861, DN-3584674, 50105488</td>
+            <td>2026-12-15 11:44</td>
+            <td>19h 31m</td>
+          </tr>
+          <tr>
+            <td><strong>TASK-5448364</strong></td>
+            <td><span class="status-pill status-progress">IN PROGRESS</span></td>
+            <td>DOCK54</td>
+            <td>DN-3588300</td>
+            <td>2026-12-15 13:41</td>
+            <td>17h 23m</td>
+          </tr>
       </tbody>
     </table>
   </div>
   <div class="meta-row">
-    <span>Arnulfo Munguia · <span class="data-source">WISE Live Load Tasks</span></span>
-    <span>1 IN_PROGRESS · 261 CLOSED · 2 CANCELLED</span>
+    <span>GURUNANDA + ARNULFO MUNGUIA (userId 89) at DOCK50–DOCK72 · <span class="data-source">WISE live tasks</span></span>
+    <span>2 live out · 0 live in · 0 closed today · duration = task start → snapshot</span>
   </div>
 </div>
 
@@ -223,13 +239,128 @@
 <div class="panel">
   <div class="panel-header">
     <h2>Door Utilization — DOCK50–DOCK72</h2>
-    <span class="badge">5 active · 23 occupied</span>
+    <span class="badge">10 occupied · 23 doors</span>
   </div>
   <div class="door-grid" id="door-grid">
+      <div class="door-card">
+        <span class="door-label">DOCK50</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee">👤 daira gonzalez</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK51</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK52</span>
+        <span class="door-status">🟢 Occupied · 17h 55m · 2 tasks</span>
+        <span class="door-assignee">👤 EDUARDO MEJIA</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK53</span>
+        <span class="door-status">🟢 Occupied · 23h 17m · 3 tasks</span>
+        <span class="door-assignee">👤 ARNULFO MUNGUIA</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK54</span>
+        <span class="door-status">🟢 Occupied · 17h 53m · 1 task</span>
+        <span class="door-assignee">👤 ARNULFO MUNGUIA</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK55</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK56</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK57</span>
+        <span class="door-status">🟢 Occupied · 23h 14m · 1 task</span>
+        <span class="door-assignee">👤 julian rios</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK58</span>
+        <span class="door-status">🟢 Occupied · 11d 22h · 1 task</span>
+        <span class="door-assignee">👤 ARNULFO MUNGUIA</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK59</span>
+        <span class="door-status">🟢 Occupied · 16h 40m · 1 task</span>
+        <span class="door-assignee">👤 DANIELA GONZALEZ</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK60</span>
+        <span class="door-status">🟢 Occupied · 14h 43m · 1 task</span>
+        <span class="door-assignee">👤 DANIELA GONZALEZ</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK61</span>
+        <span class="door-status">🟢 Occupied · 14h 38m · 1 task</span>
+        <span class="door-assignee">👤 DANIELA GONZALEZ</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK62</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK63</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK64</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK65</span>
+        <span class="door-status">🟢 Occupied · 21d 22h · 1 task</span>
+        <span class="door-assignee">👤 julian rios</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK66</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK67</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK68</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card active">
+        <span class="door-label">DOCK69</span>
+        <span class="door-status">🟢 Occupied · 76d 21h · 1 task</span>
+        <span class="door-assignee">👤 Jorge Antonio Franco</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK70</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK71</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
+      <div class="door-card">
+        <span class="door-label">DOCK72</span>
+        <span class="door-status">⚫ Available · 0 tasks</span>
+        <span class="door-assignee" style="color:#64748b;">—</span>
+      </div>
   </div>
   <div class="meta-row">
-    <span>Active = currently assigned tasks · <span class="data-source">WISE</span></span>
-    <span>23 of 23 doors occupied</span>
+    <span>Occupied = checked-in entry ticket with open work · <span class="data-source">WISE</span></span>
+    <span>10 of 23 occupied · 43.5% · 11 with open tasks</span>
   </div>
 </div>
 
@@ -242,7 +373,7 @@
 <div class="panel">
   <div class="panel-header">
     <h2>Assignments by Assignee — Bay 4</h2>
-    <span class="badge" id="assignee-total">0 assignees</span>
+    <span class="badge" id="assignee-total">6 assignees</span>
   </div>
   <div class="table-wrap">
     <table>
@@ -255,20 +386,56 @@
         </tr>
       </thead>
       <tbody id="assignee-table">
+          <tr>
+            <td><strong>ARNULFO MUNGUIA</strong></td>
+            <td><strong>5</strong></td>
+            <td>2</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td><strong>DANIELA GONZALEZ</strong></td>
+            <td><strong>3</strong></td>
+            <td>0</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td><strong>EDUARDO MEJIA</strong></td>
+            <td><strong>2</strong></td>
+            <td>2</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td><strong>julian rios</strong></td>
+            <td><strong>2</strong></td>
+            <td>0</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td><strong>Jorge Antonio Franco</strong></td>
+            <td><strong>1</strong></td>
+            <td>0</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><strong>daira gonzalez</strong></td>
+            <td><strong>1</strong></td>
+            <td>0</td>
+            <td>1</td>
+          </tr>
       </tbody>
     </table>
   </div>
   <div class="meta-row">
-    <span>All-time task counts · <span class="data-source">WISE Bay 4</span></span>
-    <span id="assignee-summary-total"></span>
+    <span>Open task counts at DOCK50–DOCK72 · <span class="data-source">WISE Bay 4</span></span>
+    <span id="assignee-summary-total">14 open tasks · 6 assignees</span>
   </div>
 </div>
 
 <!-- OUTBOUND ORDERS -->
 <div class="panel">
   <div class="panel-header">
-    <h2>Outbound Orders — GURUNANDA</h2>
-    <span class="badge">200 total</span>
+    <h2>Outbound Load Status — 2026-12-16</h2>
+    <span class="badge">72 loads</span>
   </div>
   <div class="table-wrap">
     <table>
@@ -281,26 +448,31 @@
       </thead>
       <tbody>
         <tr>
-          <td><span class="status-pill status-progress">PLANNED</span></td>
-          <td><strong>194</strong></td>
-          <td>97.0%</td>
+          <td><span class="status-pill status-active">NEW</span></td>
+          <td><strong>68</strong></td>
+          <td>94.4%</td>
         </tr>
         <tr>
-          <td><span class="status-pill status-active">OPEN</span></td>
-          <td><strong>6</strong></td>
-          <td>3.0%</td>
+          <td><span class="status-pill status-progress">LOADING</span></td>
+          <td><strong>2</strong></td>
+          <td>2.8%</td>
+        </tr>
+        <tr>
+          <td><span class="status-pill status-closed">LOADED</span></td>
+          <td><strong>2</strong></td>
+          <td>2.8%</td>
         </tr>
         <tr style="background:rgba(251,191,36,.04);">
           <td colspan="3" style="text-align:center;color:#64748b;padding:14px;">
-            No orders are currently LOADED. Scheduled outbound % unavailable — appointment API returned no data.
+            2 of 72 loads at SHIPPED / LOADED (2.8%) · 72 outbound appointment rows, 1 CANCEL-led row excluded
           </td>
         </tr>
       </tbody>
     </table>
   </div>
   <div class="meta-row">
-    <span>GURUNANDA, LLC (ORG-655875) · <span class="data-source">WISE</span></span>
-    <span>200 outbound orders</span>
+    <span>Facility-wide outbound appointments (appointments carry no dock field) · <span class="data-source">WISE</span></span>
+    <span>72 loads · 2 loaded</span>
   </div>
 </div>
 
@@ -309,83 +481,720 @@
 </div><!-- /two-col -->
 
 <script>
-// ── EMBEDDED DATA ──
+// ── EMBEDDED DATA (generated from the live WISE pull; no value is estimated) ──
 var DATA = {
-  refreshedAt: "2026-07-30T17:00 PDT",
-  
-  // Arnulfo LIVE_LOAD tasks (sorted: IN_PROGRESS first)
-  arnulfoTasks: [
-    {"id":"TASK-5331479","status":"IN_PROGRESS","dockId":"552","door":"DOCK53","loads":["DN-3269666"],"checkIn":"2026-07-30T23:13:50","startTime":"2026-07-30T22:54:24"},
-    {"id":"TASK-5330957","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-5072625","QCSAMPLE7/30"],"checkIn":"2026-07-30T20:34:51","startTime":"2026-07-30T20:34:02","endTime":"2026-07-30T20:49:39"},
-    {"id":"TASK-5319720","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3254484"],"checkIn":"2026-07-21T21:24:37","startTime":"2026-07-21T21:20:32","endTime":"2026-07-22T18:42:14"},
-    {"id":"TASK-5317548","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["Shipment008 UNIS BOL"],"checkIn":"2026-07-18T20:53:07","startTime":"2026-07-18T20:50:30","endTime":"2026-07-18T23:45:12"},
-    {"id":"TASK-5311171","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3243177"],"checkIn":"2026-07-10T23:07:45","startTime":"2026-07-10T22:58:43","endTime":"2026-07-11T02:01:31"},
-    {"id":"TASK-5309530","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["NITINS0706"],"checkIn":"2026-07-08T22:42:45","startTime":"2026-07-08T22:36:18","endTime":"2026-07-09T01:41:00"},
-    {"id":"TASK-5304632","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["CS02419963 UNIS BOL"],"checkIn":"2026-07-01T20:10:00","startTime":"2026-07-01T19:58:10","endTime":"2026-07-01T21:24:35"},
-    {"id":"TASK-5281114","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3189543"],"checkIn":"2026-06-06T17:27:17","startTime":"2026-06-06T17:18:44","endTime":"2026-06-06T19:25:01"},
-    {"id":"TASK-5274721","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3180277"],"checkIn":"2026-05-28T19:31:55","startTime":"2026-05-28T19:12:16","endTime":"2026-05-28T20:05:41"},
-    {"id":"TASK-5260898","status":"CANCELLED","dockId":"570","door":"DOCK50","loads":[],"checkIn":"","startTime":"","endTime":""},
-    {"id":"TASK-5214402","status":"CLOSED","dockId":"570","door":"DOCK50","loads":["DN-3091362"],"checkIn":"2026-04-02T21:21:01","startTime":"2026-04-02T21:12:56","endTime":"2026-04-02T21:58:33"}
+ "refreshedAt": "2026-12-16 07:34 PT",
+ "snapshotUtc": "2026-12-16T15:34:37Z",
+ "source": "live read-only WISE/WMS pull (tenant LT, facility LT_F1 Valley View)",
+ "readInstants": {
+  "tickets": "2026-12-16T15:34:37.029635Z -> 2026-12-16T15:37:44.616164Z (pages 47, 46921 unique of server total 46921)",
+  "doors": "2026-12-16T15:34:18.198769Z",
+  "tasks": "2026-12-16T15:34:18.747034Z",
+  "closedTasks": "2026-12-16T15:39:15.261943Z",
+  "appointments": "2026-12-16T15:34:32.546672Z",
+  "plannedOrders": "2026-12-16T15:34:19.239925Z"
+ },
+ "definitions": {
+  "doorOccupancy": "OCCUPIED = an entry ticket whose own dock field is the door is still 'Window Checked In' AND the work behind it is still open (NEW / IN_PROGRESS / EXCEPTION). The dock-master dockStatus flag is published separately and is not used for the KPI.",
+  "duration": "earliest live ticket window check-in -> occupancy snapshot instant, resolved as real elapsed time per timestamp's own UTC offset.",
+  "assignmentsByAssignee": "open tasks at DOCK50-DOCK72 grouped by assigneeUserName (load / receive split).",
+  "namedTask": "No WISE field stores the YMS task name 'Guru live out / in assign to Arnulfo'; it is resolved as customer GURUNANDA + assignee ARNULFO MUNGUIA (userId 89) at DOCK50-DOCK72, LOAD = live out / RECEIVE = live in.",
+  "scheduleRates": "facility-wide appointments for the day, CANCEL-led rows excluded; received = receipts at RECEIVED / CLOSED / TASK_COMPLETED, loaded = loads at SHIPPED / LOADED."
+ },
+ "totals": {
+  "doors": 23,
+  "occupied": 10,
+  "occupiedPct": 43.5,
+  "occupiedDoors": [
+   "DOCK52",
+   "DOCK53",
+   "DOCK54",
+   "DOCK57",
+   "DOCK58",
+   "DOCK59",
+   "DOCK60",
+   "DOCK61",
+   "DOCK65",
+   "DOCK69"
   ],
-  
-  // Door data
-  doors: [
-    {"door":"DOCK50","active":true,"loadTasks":0,"receiveTasks":1,"total":119,"assignees":["daira gonzalez"]},
-    {"door":"DOCK51","active":false,"loadTasks":0,"receiveTasks":0,"total":173,"assignees":[]},
-    {"door":"DOCK52","active":true,"loadTasks":1,"receiveTasks":0,"total":250,"assignees":["ARNULFO MUNGUIA"]},
-    {"door":"DOCK53","active":true,"loadTasks":2,"receiveTasks":0,"total":249,"assignees":["ARNULFO MUNGUIA"]},
-    {"door":"DOCK54","active":true,"loadTasks":1,"receiveTasks":0,"total":349,"assignees":["ARNULFO MUNGUIA"]},
-    {"door":"DOCK55","active":false,"loadTasks":0,"receiveTasks":0,"total":342,"assignees":[]},
-    {"door":"DOCK56","active":false,"loadTasks":0,"receiveTasks":0,"total":318,"assignees":[]},
-    {"door":"DOCK57","active":false,"loadTasks":0,"receiveTasks":0,"total":240,"assignees":[]},
-    {"door":"DOCK58","active":false,"loadTasks":0,"receiveTasks":0,"total":184,"assignees":[]},
-    {"door":"DOCK59","active":false,"loadTasks":0,"receiveTasks":0,"total":115,"assignees":[]},
-    {"door":"DOCK60","active":false,"loadTasks":0,"receiveTasks":0,"total":114,"assignees":[]},
-    {"door":"DOCK61","active":false,"loadTasks":0,"receiveTasks":0,"total":73,"assignees":[]},
-    {"door":"DOCK62","active":false,"loadTasks":0,"receiveTasks":0,"total":118,"assignees":[]},
-    {"door":"DOCK63","active":false,"loadTasks":0,"receiveTasks":0,"total":41,"assignees":[]},
-    {"door":"DOCK64","active":false,"loadTasks":0,"receiveTasks":0,"total":60,"assignees":[]},
-    {"door":"DOCK65","active":false,"loadTasks":0,"receiveTasks":0,"total":83,"assignees":[]},
-    {"door":"DOCK66","active":false,"loadTasks":0,"receiveTasks":0,"total":255,"assignees":[]},
-    {"door":"DOCK67","active":true,"loadTasks":0,"receiveTasks":1,"total":205,"assignees":["DANIELA GONZALEZ"]},
-    {"door":"DOCK68","active":false,"loadTasks":0,"receiveTasks":0,"total":103,"assignees":[]},
-    {"door":"DOCK69","active":false,"loadTasks":0,"receiveTasks":0,"total":155,"assignees":[]},
-    {"door":"DOCK70","active":false,"loadTasks":0,"receiveTasks":0,"total":93,"assignees":[]},
-    {"door":"DOCK71","active":false,"loadTasks":0,"receiveTasks":0,"total":90,"assignees":[]},
-    {"door":"DOCK72","active":false,"loadTasks":0,"receiveTasks":0,"total":10,"assignees":[]}
+  "available": 13,
+  "reserved": 0,
+  "doorsWithTasks": 11,
+  "dockFlagOccupiedCount": 20,
+  "openTasks": 14,
+  "openLoad": 4,
+  "openReceive": 10,
+  "doorsOpenTaskNoTicket": 1,
+  "checkedInTicketsOnDoors": 3062,
+  "staleTickets": 3050,
+  "closedTodayOnDoors": 0,
+  "plannedGurunandaOrders": 174
+ },
+ "arnulfoTasks": [
+  {
+   "id": "TASK-5448218",
+   "status": "IN_PROGRESS",
+   "type": "LOAD",
+   "door": "DOCK53",
+   "ref": "DN-3586861, DN-3584674, 50105488",
+   "checkIn": "2026-12-15 11:44",
+   "checkInSource": "entry ticket window check-in",
+   "startTime": "2026-12-15T12:02:49",
+   "endTime": null,
+   "duration": "19h 31m"
+  },
+  {
+   "id": "TASK-5448364",
+   "status": "IN_PROGRESS",
+   "type": "LOAD",
+   "door": "DOCK54",
+   "ref": "DN-3588300",
+   "checkIn": "2026-12-15 13:41",
+   "checkInSource": "entry ticket window check-in",
+   "startTime": "2026-12-15T14:11:30",
+   "endTime": null,
+   "duration": "17h 23m"
+  }
+ ],
+ "arnulfoCounts": {
+  "liveOut": 2,
+  "liveIn": 0,
+  "liveOutIds": [
+   "TASK-5448364",
+   "TASK-5448218"
   ],
-  
-  // Assignee breakdown
-  assignees: [
-    {"name":"ARNULFO MUNGUIA","total":822,"load":820,"receive":2},
-    {"name":"DANIEL BELTRAN","total":801,"load":800,"receive":1},
-    {"name":"MARIANA RODRIGUEZ DESIDERIO","total":463,"load":0,"receive":463},
-    {"name":"CAREN CUBIDES","total":404,"load":0,"receive":404},
-    {"name":"Caren Cubides","total":401,"load":1,"receive":400},
-    {"name":"DANIELA GONZALEZ","total":354,"load":0,"receive":354},
-    {"name":"daira gonzalez","total":323,"load":0,"receive":323},
-    {"name":"GEORGE LC BROWN","total":152,"load":152,"receive":0},
-    {"name":"RENATO ROSALES GARCIA","total":150,"load":150,"receive":0},
-    {"name":"MARTIN MUNGUIA","total":100,"load":100,"receive":0},
-    {"name":"Fatima Del Rosario Ponce","total":98,"load":0,"receive":98},
-    {"name":"RUFINO MUNGUIA","total":84,"load":1,"receive":83},
-    {"name":"David Ramirez Selva","total":77,"load":77,"receive":0},
-    {"name":"JULIO CESAR ALVARADO","total":70,"load":64,"receive":6},
-    {"name":"ANABEL GONZALEZ","total":64,"load":1,"receive":63},
-    {"name":"NAHOMI CABALLERO","total":53,"load":0,"receive":53},
-    {"name":"LUIS VELAZQUEZ","total":39,"load":34,"receive":5},
-    {"name":"luis chiguil","total":39,"load":0,"receive":39},
-    {"name":"JESUS ESPINOZA","total":37,"load":27,"receive":10},
-    {"name":"LORENZO RODRIGUEZ","total":32,"load":32,"receive":0},
-    {"name":"Viridiana Martinez","total":24,"load":0,"receive":24},
-    {"name":"PEDRO AVILA","total":23,"load":21,"receive":2},
-    {"name":"RAMON SICAIROS MORALES","total":22,"load":22,"receive":0},
-    {"name":"Anthony Vazquez","total":22,"load":20,"receive":2},
-    {"name":"Felix Nieto wences","total":21,"load":0,"receive":21}
-  ]
+  "liveInIds": [],
+  "closedToday": 0,
+  "closedTodayOut": 0,
+  "closedTodayIn": 0,
+  "transactionsToday": 2
+ },
+ "doors": [
+  {
+   "door": "DOCK50",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [
+    "TASK-5090739"
+   ],
+   "assignees": [
+    "daira gonzalez"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK51",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK52",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 2,
+   "loadTasks": 2,
+   "receiveTasks": 0,
+   "duration": "17h 55m",
+   "durationSeconds": 64527,
+   "liveTickets": [
+    "ET-1194155",
+    "ET-1194022"
+   ],
+   "liveTicketCheckIn": "2026-12-15 13:39",
+   "taskIds": [
+    "TASK-5448494",
+    "TASK-5448363"
+   ],
+   "assignees": [
+    "EDUARDO MEJIA"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK53",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 3,
+   "loadTasks": 1,
+   "receiveTasks": 2,
+   "duration": "23h 17m",
+   "durationSeconds": 83856,
+   "liveTickets": [
+    "ET-1193937",
+    "ET-1193706"
+   ],
+   "liveTicketCheckIn": "2026-12-15 08:17",
+   "taskIds": [
+    "TASK-5448218",
+    "TASK-5448362",
+    "TASK-5447825"
+   ],
+   "assignees": [
+    "ARNULFO MUNGUIA"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK54",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 1,
+   "receiveTasks": 0,
+   "duration": "17h 53m",
+   "durationSeconds": 64400,
+   "liveTickets": [
+    "ET-1194023"
+   ],
+   "liveTicketCheckIn": "2026-12-15 13:41",
+   "taskIds": [
+    "TASK-5448364"
+   ],
+   "assignees": [
+    "ARNULFO MUNGUIA"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK55",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "AVAILABLE",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK56",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "AVAILABLE",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK57",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "23h 14m",
+   "durationSeconds": 83641,
+   "liveTickets": [
+    "ET-1193713"
+   ],
+   "liveTicketCheckIn": "2026-12-15 08:20",
+   "taskIds": [
+    "TASK-5447729"
+   ],
+   "assignees": [
+    "julian rios"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK58",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "11d 22h",
+   "durationSeconds": 1032616,
+   "liveTickets": [
+    "ET-1188647"
+   ],
+   "liveTicketCheckIn": "2026-12-04 08:44",
+   "taskIds": [
+    "TASK-5438792"
+   ],
+   "assignees": [
+    "ARNULFO MUNGUIA"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK59",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "16h 40m",
+   "durationSeconds": 60045,
+   "liveTickets": [
+    "ET-1194073"
+   ],
+   "liveTicketCheckIn": "2026-12-15 14:53",
+   "taskIds": [
+    "TASK-5448419"
+   ],
+   "assignees": [
+    "DANIELA GONZALEZ"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK60",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "14h 43m",
+   "durationSeconds": 52989,
+   "liveTickets": [
+    "ET-1194159"
+   ],
+   "liveTicketCheckIn": "2026-12-15 16:51",
+   "taskIds": [
+    "TASK-5448495"
+   ],
+   "assignees": [
+    "DANIELA GONZALEZ"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK61",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "14h 38m",
+   "durationSeconds": 52688,
+   "liveTickets": [
+    "ET-1194162"
+   ],
+   "liveTicketCheckIn": "2026-12-15 16:56",
+   "taskIds": [
+    "TASK-5448496"
+   ],
+   "assignees": [
+    "DANIELA GONZALEZ"
+   ],
+   "dockStatusFlag": "AVAILABLE",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK62",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK63",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK64",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK65",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "21d 22h",
+   "durationSeconds": 1893639,
+   "liveTickets": [
+    "ET-1185386"
+   ],
+   "liveTicketCheckIn": "2026-11-24 09:33",
+   "taskIds": [
+    "TASK-5429183"
+   ],
+   "assignees": [
+    "julian rios"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK66",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK67",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK68",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK69",
+   "status": "Occupied",
+   "occupied": true,
+   "activeTasks": 1,
+   "loadTasks": 0,
+   "receiveTasks": 1,
+   "duration": "76d 21h",
+   "durationSeconds": 6644869,
+   "liveTickets": [
+    "ET-1162686"
+   ],
+   "liveTicketCheckIn": "2026-09-30 10:46",
+   "taskIds": [
+    "TASK-5381972"
+   ],
+   "assignees": [
+    "Jorge Antonio Franco"
+   ],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": false
+  },
+  {
+   "door": "DOCK70",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK71",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "OCCUPIED",
+   "flagDisagrees": true
+  },
+  {
+   "door": "DOCK72",
+   "status": "Available",
+   "occupied": false,
+   "activeTasks": 0,
+   "loadTasks": 0,
+   "receiveTasks": 0,
+   "duration": "\u2014",
+   "durationSeconds": null,
+   "liveTickets": [],
+   "liveTicketCheckIn": null,
+   "taskIds": [],
+   "assignees": [],
+   "dockStatusFlag": "OCCUPIED",
+   "spaceStatusFlag": "EMPTY",
+   "flagDisagrees": true
+  }
+ ],
+ "assignees": [
+  {
+   "name": "ARNULFO MUNGUIA",
+   "total": 5,
+   "load": 2,
+   "receive": 3,
+   "doors": [
+    "DOCK53",
+    "DOCK54",
+    "DOCK58"
+   ],
+   "tasks": [
+    "TASK-5448364",
+    "TASK-5448218",
+    "TASK-5448362",
+    "TASK-5447825",
+    "TASK-5438792"
+   ]
+  },
+  {
+   "name": "DANIELA GONZALEZ",
+   "total": 3,
+   "load": 0,
+   "receive": 3,
+   "doors": [
+    "DOCK59",
+    "DOCK60",
+    "DOCK61"
+   ],
+   "tasks": [
+    "TASK-5448496",
+    "TASK-5448495",
+    "TASK-5448419"
+   ]
+  },
+  {
+   "name": "EDUARDO MEJIA",
+   "total": 2,
+   "load": 2,
+   "receive": 0,
+   "doors": [
+    "DOCK52"
+   ],
+   "tasks": [
+    "TASK-5448494",
+    "TASK-5448363"
+   ]
+  },
+  {
+   "name": "julian rios",
+   "total": 2,
+   "load": 0,
+   "receive": 2,
+   "doors": [
+    "DOCK57",
+    "DOCK65"
+   ],
+   "tasks": [
+    "TASK-5447729",
+    "TASK-5429183"
+   ]
+  },
+  {
+   "name": "Jorge Antonio Franco",
+   "total": 1,
+   "load": 0,
+   "receive": 1,
+   "doors": [
+    "DOCK69"
+   ],
+   "tasks": [
+    "TASK-5381972"
+   ]
+  },
+  {
+   "name": "daira gonzalez",
+   "total": 1,
+   "load": 0,
+   "receive": 1,
+   "doors": [
+    "DOCK50"
+   ],
+   "tasks": [
+    "TASK-5090739"
+   ]
+  }
+ ],
+ "schedule": {
+  "today": {
+   "day": "2026-12-16",
+   "rowsPulled": 96,
+   "cancelLed": 1,
+   "inbound": 23,
+   "inboundWithReceipt": 23,
+   "received": 0,
+   "pctReceived": 0.0,
+   "receivedInclInProgress": 4,
+   "pctReceivedInclInProgress": 17.4,
+   "receiptStatuses": {
+    "IMPORTED": 14,
+    "OPEN": 6,
+    "IN_PROGRESS": 4
+   },
+   "outboundRows": 72,
+   "outbound": 72,
+   "loaded": 2,
+   "pctLoaded": 2.8,
+   "loadStatuses": {
+    "NEW": 68,
+    "LOADED": 2,
+    "LOADING": 2
+   },
+   "gurunanda": {
+    "appointments": 14,
+    "inbound": 5,
+    "outbound": 9,
+    "received": 0,
+    "loaded": 0,
+    "pctReceived": 0.0,
+    "pctLoaded": 0.0
+   }
+  },
+  "prior": {
+   "day": "2026-12-15",
+   "rowsPulled": 115,
+   "cancelLed": 2,
+   "inbound": 25,
+   "inboundWithReceipt": 25,
+   "received": 5,
+   "pctReceived": 20.0,
+   "receivedInclInProgress": 10,
+   "pctReceivedInclInProgress": 40.0,
+   "receiptStatuses": {
+    "IMPORTED": 6,
+    "CLOSED": 5,
+    "OPEN": 3,
+    "IN_PROGRESS": 5,
+    "FORCE_CLOSED": 2,
+    "EXCEPTION": 4
+   },
+   "outboundRows": 88,
+   "outbound": 88,
+   "loaded": 64,
+   "pctLoaded": 72.7,
+   "loadStatuses": {
+    "NEW": 24,
+    "SHIPPED": 64
+   },
+   "gurunanda": {
+    "appointments": 24,
+    "inbound": 3,
+    "outbound": 21,
+    "received": 0,
+    "loaded": 16,
+    "pctReceived": 0.0,
+    "pctLoaded": 76.2
+   }
+  }
+ },
+ "closedTodayRows": []
 };
 
 // ── RENDER ──
+var REFRESH_ISO = DATA.snapshotUtc;
 
 function fmtTime(iso) {
   if (!iso) return '—';
@@ -394,65 +1203,80 @@ function fmtTime(iso) {
   return d.toLocaleString('en-US', {timeZone:'America/Los_Angeles', month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
 }
 
+function fmtElapsed(startIso) {
+  if (!startIso) return '—';
+  var s = new Date(startIso), e = new Date(REFRESH_ISO);
+  if (isNaN(s.getTime()) || isNaN(e.getTime())) return '—';
+  var ms = e - s;
+  if (ms < 0) return '—';
+  var d = Math.floor(ms/86400000), h = Math.floor((ms%86400000)/3600000), m = Math.floor((ms%3600000)/60000);
+  if (d) return d+'d '+h+'h '+m+'m';
+  if (h) return h+'h '+m+'m';
+  return m+'m';
+}
+
 function fmtDuration(start, end) {
-  if (!start || !end) return '—';
+  if (!start || !end) return end ? fmtElapsed(start) : '—';
   var s = new Date(start), e = new Date(end);
   if (isNaN(s.getTime()) || isNaN(e.getTime())) return '—';
   var ms = e - s;
   if (ms < 0) return '—';
-  var h = Math.floor(ms/3600000);
-  var m = Math.floor((ms%3600000)/60000);
-  return h ? h+'h '+m+'m' : m+'m';
+  var d = Math.floor(ms/86400000), h = Math.floor((ms%86400000)/3600000), m = Math.floor((ms%3600000)/60000);
+  if (d) return d+'d '+h+'h '+m+'m';
+  if (h) return h+'h '+m+'m';
+  return m+'m';
 }
 
 function statusClass(s) {
   if (s === 'IN_PROGRESS') return 'status-progress';
-  if (s === 'CLOSED') return 'status-closed';
-  return 'status-active';
+  if (s === 'CLOSED' || s === 'FORCE_CLOSED') return 'status-closed';
+  if (s === 'NEW') return 'status-active';
+  return 'status-progress';
 }
 
-// Render Arnulfo tasks
+// Render the Arnulfo live out / in rows (server-rendered markup is replaced with the same values)
 var tbody = document.getElementById('arnulfo-live-table');
-DATA.arnulfoTasks.forEach(function(t) {
-  var tr = document.createElement('tr');
-  tr.innerHTML = [
-    '<td><strong>'+t.id+'</strong></td>',
-    '<td><span class="status-pill '+statusClass(t.status)+'">'+t.status.replace('_',' ')+'</span></td>',
-    '<td>'+t.door+'</td>',
-    '<td>'+t.loads.join(', ')+'</td>',
-    '<td>'+fmtTime(t.checkIn)+'</td>',
-    '<td>'+fmtDuration(t.startTime, t.endTime || (t.status==='IN_PROGRESS' ? new Date().toISOString() : t.endTime))+'</td>'
-  ].join('');
-  tbody.appendChild(tr);
-});
+if (tbody && DATA.arnulfoTasks.length) {
+  tbody.innerHTML = DATA.arnulfoTasks.map(function(t) {
+    return [
+      '<td><strong>'+t.id+'</strong></td>',
+      '<td><span class="status-pill '+statusClass(t.status)+'">'+t.status.replace('_',' ')+'</span></td>',
+      '<td>'+t.door+'</td>',
+      '<td>'+(t.ref || '—')+'</td>',
+      '<td>'+(t.checkIn || '—')+'</td>',
+      '<td>'+(t.duration || (t.endTime ? fmtDuration(t.startTime, t.endTime) : fmtElapsed(t.startTime)))+'</td>'
+    ].join('');
+  }).map(function(cells){ return '<tr>'+cells+'</tr>'; }).join('');
+}
 
-// Render doors
+// Render doors (status + occupancy duration)
 var doorGrid = document.getElementById('door-grid');
-DATA.doors.forEach(function(d) {
-  var el = document.createElement('div');
-  el.className = 'door-card' + (d.active ? ' active' : '');
-  el.innerHTML = [
-    '<span class="door-label">'+d.door+'</span>',
-    '<span class="door-status">'+ (d.active ? '🟢 Active' : '⚫ Idle') +' · '+d.total+' tasks</span>',
-    d.assignees.length ? '<span class="door-assignee">👤 '+d.assignees.join(', ')+'</span>' : '<span class="door-assignee" style="color:#64748b;">—</span>'
-  ].join('');
-  doorGrid.appendChild(el);
-});
+if (doorGrid && DATA.doors.length) {
+  doorGrid.innerHTML = DATA.doors.map(function(d) {
+    var line = d.occupied
+      ? '🟢 Occupied · '+d.duration+' · '+d.activeTasks+' task'+(d.activeTasks === 1 ? '' : 's')
+      : (d.status === 'Reserved' ? '🟡 Reserved · 0 tasks' : '⚫ Available · 0 tasks');
+    var who = d.assignees.length
+      ? '<span class="door-assignee">👤 '+d.assignees.join(', ')+'</span>'
+      : '<span class="door-assignee" style="color:#64748b;">—</span>';
+    return '<div class="door-card'+(d.occupied ? ' active' : '')+'">'+
+      '<span class="door-label">'+d.door+'</span>'+
+      '<span class="door-status">'+line+'</span>'+ who +
+      '</div>';
+  }).join('');
+}
 
 // Render assignees
 var aBody = document.getElementById('assignee-table');
-DATA.assignees.forEach(function(a) {
-  var tr = document.createElement('tr');
-  tr.innerHTML = [
-    '<td><strong>'+a.name+'</strong></td>',
-    '<td><strong>'+a.total+'</strong></td>',
-    '<td>'+(a.load || '0')+'</td>',
-    '<td>'+(a.receive || '0')+'</td>'
-  ].join('');
-  aBody.appendChild(tr);
-});
+if (aBody && DATA.assignees.length) {
+  aBody.innerHTML = DATA.assignees.map(function(a) {
+    return '<tr><td><strong>'+a.name+'</strong></td><td><strong>'+a.total+'</strong></td>'+
+      '<td>'+a.load+'</td><td>'+a.receive+'</td></tr>';
+  }).join('');
+}
 document.getElementById('assignee-total').textContent = DATA.assignees.length + ' assignees';
-document.getElementById('assignee-summary-total').textContent = 'Top 25 of ' + DATA.assignees.length + ' assignees shown';
+document.getElementById('assignee-summary-total').textContent =
+  DATA.totals.openTasks + ' open tasks · ' + DATA.assignees.length + ' assignees';
 
 // Refresh time
 document.getElementById('refreshedAt').textContent = DATA.refreshedAt;
