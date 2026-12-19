@@ -7,18 +7,21 @@
   "facilityId": "LT_F1",
   "facilityName": "Valley View",
   "timeZone": "America/Los_Angeles",
-  "pulledAt": "2026-12-16T14:48:21Z",
-  "latestRefreshedAt": "2026-12-16T14:48:18.078Z",
+  "pulledAt": "2026-12-19T14:41:41Z",
+  "latestRefreshedAt": "2026-12-19T14:41:39.387Z",
+  "run": 73,
+  "deployCommit": "3938c3c55aba6a4bf9cda9a37dc23e655dcccae8",
+  "snapshotFile": "valley-view-data-2026-12-19.json",
   "tabs": {
     "bay1": {
       "title": "Team 1",
       "reportType": "bay1",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:47:41.375Z",
+      "refreshedAt": "2026-12-19T14:41:06.962Z",
       "metrics": [
         {
           "label": "Total Planned",
-          "value": 655
+          "value": 427
         },
         {
           "label": "Customers",
@@ -27,85 +30,85 @@
       ],
       "plannedOrders": {
         "supported": true,
-        "rowCount": 655
+        "rowCount": 427
       },
       "inYardFullEquipment": {
         "supported": true,
         "rowCount": 0
       },
-      "payloadSha256": "2d0675d2b8db615ae550e5f68bf84d6cf23be8d77dbe5fdb7c62e0a616e5b8bb"
+      "payloadSha256": "bc9ea0ce09e24129281c139ac8c9473e93b04f845e559e2d8ba8190a23b9bbbb"
     },
     "bay2": {
       "title": "Team 2",
       "reportType": "bay2Ecomm",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:47:45.003Z",
+      "refreshedAt": "2026-12-19T14:41:10.587Z",
       "metrics": [
         {
           "label": "Count of Order #",
-          "value": "651",
+          "value": "349",
           "sub": "WISE planned orders"
         },
         {
           "label": "Sum of BASE QTY",
-          "value": "39080",
+          "value": "73114",
           "sub": "WISE base quantity"
         },
         {
           "label": "Past SLA",
-          "value": "518",
+          "value": "341",
           "sub": "Orders older than 24 hours"
         },
         {
           "label": "Customers",
-          "value": "19",
+          "value": "16",
           "sub": "Team 2 customer set"
         }
       ],
       "plannedOrders": {
         "supported": true,
-        "rowCount": 651
+        "rowCount": 349
       },
       "inYardFullEquipment": {
         "supported": true,
-        "rowCount": 1
+        "rowCount": 0
       },
-      "payloadSha256": "eede4b5368454e54a845bc1bf763b1fefe2bf3488ac831029c1fc034414b4df3"
+      "payloadSha256": "cbc8b0b326a1b03d3225dcb7955c5f9f5703479ced8a54d8b648c5010ad6db99"
     },
     "bay3": {
       "title": "Team 3",
       "reportType": "bay3",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:47:49.446Z",
+      "refreshedAt": "2026-12-19T14:41:14.942Z",
       "metrics": [
         {
           "label": "Total Planned",
-          "value": 237
+          "value": 181
         },
         {
           "label": "Customers",
-          "value": 5
+          "value": 7
         }
       ],
       "plannedOrders": {
         "supported": true,
-        "rowCount": 237
+        "rowCount": 181
       },
       "inYardFullEquipment": {
         "supported": true,
-        "rowCount": 6
+        "rowCount": 10
       },
-      "payloadSha256": "40143a60d93e23f3f287afb8a8420f7744ee3d4b24a0e1603a7ec2db2700b031"
+      "payloadSha256": "2f2e9ba7728499f29587793713318296c3148636158c6b5e30d39387a631ad15"
     },
     "bay4": {
       "title": "Team 4",
       "reportType": "bay4",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:47:54.221Z",
+      "refreshedAt": "2026-12-19T14:41:19.120Z",
       "metrics": [
         {
           "label": "Total Planned",
-          "value": 175
+          "value": 122
         },
         {
           "label": "Customers",
@@ -114,44 +117,44 @@
       ],
       "plannedOrders": {
         "supported": true,
-        "rowCount": 175
+        "rowCount": 122
       },
       "inYardFullEquipment": {
         "supported": true,
-        "rowCount": 5
+        "rowCount": 6
       },
-      "payloadSha256": "ff5c0a5a7cae278000b4efc8676fbb4677a88b6f49ca1d87bd8467f6e0440f2a"
+      "payloadSha256": "1e1d9b7eadaf82d1df3b50d04781f31c9bbfb46faa212dccc1eba5cb4332821e"
     },
     "bay5": {
       "title": "Team 5",
       "reportType": "bay5",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:47:56.983Z",
+      "refreshedAt": "2026-12-19T14:41:22.121Z",
       "metrics": [
         {
           "label": "Total Planned",
-          "value": 370
+          "value": 100
         },
         {
           "label": "Customers",
-          "value": 5
+          "value": 4
         }
       ],
       "plannedOrders": {
         "supported": true,
-        "rowCount": 370
+        "rowCount": 100
       },
       "inYardFullEquipment": {
         "supported": true,
-        "rowCount": 1
+        "rowCount": 2
       },
-      "payloadSha256": "c5f14812ee70bb65b5b3d61ba0808e8e6002c5caf2ad95ac87f4b5780accc550"
+      "payloadSha256": "9561c2943d3a58e174ebaf0958c5c2c6f0d59df642eba1fa4a594a39c89450cb"
     },
     "evelyn": {
       "title": "Team 2 LTL",
       "reportType": "evelynGreenPivot",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:48:00.091Z",
+      "refreshedAt": "2026-12-19T14:41:25.125Z",
       "metrics": [
         {
           "label": "Count of Order",
@@ -174,22 +177,22 @@
         "supported": true,
         "rowCount": 0
       },
-      "payloadSha256": "a1a33725d27981a7a30be8eec3ea19eb7b22ff5309dd763e9778fe96b0bfce27"
+      "payloadSha256": "e33fedb992291729dbcab66e6f505f2c21cc8c3ff683047e9cc1c0f374341a61"
     },
     "crateBarrel": {
       "title": "Crate & Barrel Equipment",
       "reportType": "crateEquipment",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:48:00.155Z",
+      "refreshedAt": "2026-12-19T14:41:25.200Z",
       "metrics": [
         {
           "label": "Equipment History",
-          "value": "151",
+          "value": "175",
           "sub": "WISE yard equipment"
         },
         {
           "label": "Latest Activity",
-          "value": "151",
+          "value": "174",
           "sub": "Rows with gate check-in"
         },
         {
@@ -206,16 +209,16 @@
         "supported": true,
         "rowCount": 0
       },
-      "payloadSha256": "7f93ae4feef11ea3f1d74a3f9203e64b83841202601e9dededc6627e1ba7cb2d",
+      "payloadSha256": "0e0df94a9b3be172be10e01cfcc29f39225f2be78cadac1be2d129da23018602",
       "crateEquipment": {
-        "rowCount": 151
+        "rowCount": 175
       }
     },
     "bpWorkload": {
       "title": "B.P. Workload",
       "reportType": "bpWorkload",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:48:01.447Z",
+      "refreshedAt": "2026-12-19T14:41:26.301Z",
       "metrics": [
         {
           "label": "Customers",
@@ -224,13 +227,13 @@
         },
         {
           "label": "Containers FULL",
-          "value": "6",
+          "value": "8",
           "sub": "Current WISE yard read"
         },
         {
           "label": "New Orders",
-          "value": "109",
-          "sub": "2026-12-15"
+          "value": "63",
+          "sub": "2026-12-18"
         },
         {
           "label": "Fillable Orders",
@@ -246,7 +249,7 @@
         "supported": true,
         "rowCount": 0
       },
-      "payloadSha256": "d3c2764393f3c9dc9139027943ef02dadb24eee901186243a840733ebae2c5c6",
+      "payloadSha256": "0ec5fe88e7ec8367c83916ca57bbaae0e11fa50eea5599a66d47346b031e2e0f",
       "bpWorkload": {
         "keys": [
           "definitions",
@@ -263,38 +266,38 @@
       "title": "Night Shift",
       "reportType": "nightShift",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:48:11.344Z",
+      "refreshedAt": "2026-12-19T14:41:33.998Z",
       "metrics": [
         {
           "label": "Customers",
-          "value": "4",
+          "value": "3",
           "sub": "Night Shift customer set"
         },
         {
           "label": "FULL Containers",
-          "value": "8",
+          "value": "12",
           "sub": "Not yet devanned"
         }
       ],
       "plannedOrders": {
         "supported": true,
-        "rowCount": 1687
+        "rowCount": 1291
       },
       "inYardFullEquipment": {
         "supported": true,
-        "rowCount": 8
+        "rowCount": 12
       },
-      "payloadSha256": "fac17f8e6b8a5a6f6902dc8818ee6c5c69e9daaaaaf476fd4d5cde903e8f1c0e",
+      "payloadSha256": "7f987b0f96dfa06ff275a211278e1766abe7f0d03782b5f061b4d3f1da865a98",
       "nightShift": {
-        "rowCount": 8,
-        "customerCount": 4
+        "rowCount": 12,
+        "customerCount": 3
       }
     },
     "bay4AutoAssign": {
       "title": "Rear Guard Shack",
       "reportType": "bay4AutoAssign",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:48:17.922Z",
+      "refreshedAt": "2026-12-19T14:41:39.201Z",
       "metrics": [],
       "plannedOrders": {
         "supported": true,
@@ -304,13 +307,13 @@
         "supported": true,
         "rowCount": 0
       },
-      "payloadSha256": "df74a76bd7268ff08d6249b046c1aa5b77390474961131de05ff19205a9aefb9"
+      "payloadSha256": "39dd864e10aeaf2d57b0e3186175e657eaa314ab3a17c2e9ca81734df7e501a1"
     },
     "frontGuardShack": {
       "title": "Front Guard Shack",
       "reportType": "frontGuardPaused",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:48:18.002Z",
+      "refreshedAt": "2026-12-19T14:41:39.310Z",
       "metrics": [],
       "plannedOrders": {
         "supported": true,
@@ -320,13 +323,13 @@
         "supported": true,
         "rowCount": 0
       },
-      "payloadSha256": "20e1ef51f0dcaaf659840796d3eb7e59fe8f4ee86e88e284f39566c29d4148ef"
+      "payloadSha256": "f26b7818a6d33f6d189f0aa0638b504044ebff7c08f94c8fbd5c209b65f514f8"
     },
     "bay2AutoAssign": {
       "title": "Team 2 Auto Assign",
       "reportType": "bay2AutoAssign",
       "httpStatus": 200,
-      "refreshedAt": "2026-12-16T14:48:18.078Z",
+      "refreshedAt": "2026-12-19T14:41:39.387Z",
       "metrics": [],
       "plannedOrders": {
         "supported": true,
@@ -336,7 +339,7 @@
         "supported": true,
         "rowCount": 0
       },
-      "payloadSha256": "8cd114da9ae05f62da267fd23a8cc02daf51b81fd9391209610549421550224e"
+      "payloadSha256": "078edfdfe183b546877c3d1257b9e67970bfe7a08d8033196784fb9cbacae123"
     }
   }
 }
